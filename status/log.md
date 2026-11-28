@@ -62,3 +62,6 @@ Newest at the bottom.
 - 2026-11-28 19:42 UTC — reel **j10-portinuse** for 2026-11-29 01:00 UTC — Instagram ✅, YouTube ✅
 - 2026-11-28 19:42 UTC — X post + card for 2026-11-29 02:30 UTC ""this'll take 10 minutes"…" ✅
 - 2026-11-28 19:42 UTC — X post for 2026-11-29 11:15 UTC "build in public: the content machine rea…" ✅
+- 2026-11-28 22:04 UTC — reel **j7-mergeconflict** for 2026-11-29 21:30 UTC — Instagram ✅, YouTube ❌
+- 2026-11-28 22:04 UTC — ❌ YouTube: Invalid post: YouTube description cannot contain < or > characters.
+- 2026-11-28 22:04 UTC — ❌ run failed (see the GitHub email / Actions tab for details)

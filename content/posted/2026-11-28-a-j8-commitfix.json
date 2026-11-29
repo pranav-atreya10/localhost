@@ -39,5 +39,14 @@
   "captions": {
     "instagram": "Better commit messages: what changed, and why.\nFuture you will read it at the worst possible time.\n#git #programming #coding #developerlife #devhumor",
     "youtubeTitle": "Stop writing \"fix\" as your commit message #git"
+  },
+  "scheduledFor": "2026-11-30T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b0ca1187409e3e862b6da8d",
+    "youtube": "6b0ca1187409e3e862b6dab9"
   }
 }

@@ -1,0 +1,5 @@
+{
+  "text": "the bug: exists\nme: adds a console.log\nthe bug: disappears\nme: leaves the console.log in forever",
+  "scheduledFor": "2026-11-29T23:00:00.000Z",
+  "bufferId": "6b0c8606f3fb620256628e3b"
+}

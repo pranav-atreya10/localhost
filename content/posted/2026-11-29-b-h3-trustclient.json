@@ -84,5 +84,14 @@
   "captions": {
     "instagram": "Never trust the client: why frontend validation isn't security.\nWhat your server should check every time. Part 3/3 of \"secrets in code.\"\n#webdev #cybersecurity #backend #vibecoding #learntocode",
     "youtubeTitle": "Frontend checks aren't security #webdev"
+  },
+  "scheduledFor": "2026-11-30T01:00:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b0c8606ccd886702826f887",
+    "youtube": "6b0c8606ccd886702826f8d7"
   }
 }

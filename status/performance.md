@@ -1,4 +1,4 @@
-# Performance (auto-updated 2026-11-28 19:42 UTC)
+# Performance (auto-updated 2026-11-29 20:07 UTC)
 
 Score = 70% engagement rate + 30% views, ranked against each other (100 = best). Posts are scored after 48h live; on Saturdays (review day) the newest ones count after 24h (marked *).
 Engagement = likes + 2×comments + 3×shares + 3×saves + 4×follows. Small numbers early on = noisy, treat as hints.
@@ -23,10 +23,10 @@ Engagement = likes + 2×comments + 3×shares + 3×saves + 4×follows. Small numb
 | score | post | views | likes | replies | reposts | eng. rate |
 |---|---|---|---|---|---|---|
 | 100 | build in public update: wrote a pipeline that turns a script into a finished reel and sche | 3 | 1 | 0 | 0 | 33.3% |
-| 90* | hot take: if AI wrote it and you can't explain it, it's not ready to ship | 0 | 0 | 0 | 0 | 0.0% |
+| 90 | hot take: if AI wrote it and you can't explain it, it's not ready to ship | 0 | 0 | 0 | 0 | 0.0% |
 | 86 | a git branch isn't a copy of your project. / it's a tiny file holding one commit hash. tha | 1 | 0 | 0 | 0 | 0.0% |
-| 86* | build in public: the reel machine had 3 failed runs in its first week. each time, a later  | 0 | 0 | 0 | 0 | 0.0% |
-| 83* | my favorite error message is the one that just says "something went wrong" / thanks. very  | 0 | 0 | 0 | 0 | 0.0% |
+| 86 | build in public: the reel machine had 3 failed runs in its first week. each time, a later  | 0 | 0 | 0 | 0 | 0.0% |
+| 83 | my favorite error message is the one that just says "something went wrong" / thanks. very  | 0 | 0 | 0 | 0 | 0.0% |
 | 79 | the stages of debugging | 0 | 0 | 0 | 0 | 0.0% |
 | 73 | what's the worst bug you've spent hours on that turned out to be one character? | 0 | 0 | 0 | 0 | 0.0% |
 | 70 | me: I'll just fix one small bug / also me, 4 hours later: rewriting the entire backend | 0 | 0 | 0 | 0 | 0.0% |

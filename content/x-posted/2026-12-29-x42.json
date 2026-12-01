@@ -12,5 +12,7 @@
     },
     "verdict": "one app per port",
     "verdictTone": "bad"
-  }
+  },
+  "scheduledFor": "2026-12-02T02:30:00.000Z",
+  "bufferId": "6b0e5c1b10c83b182a94c456"
 }

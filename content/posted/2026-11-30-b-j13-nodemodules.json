@@ -50,5 +50,14 @@
   "captions": {
     "instagram": "Why you should never commit node_modules.\nAdd it to .gitignore and let npm install rebuild it.\n#git #nodejs #programming #coding #learntocode",
     "youtubeTitle": "Never commit node_modules (do this instead) #git"
+  },
+  "scheduledFor": "2026-12-02T01:00:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b0e225c7378ab8d1906de4e",
+    "youtube": "6b0e225c7378ab8d1906de7f"
   }
 }

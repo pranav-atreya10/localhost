@@ -70,3 +70,8 @@ Newest at the bottom.
 - 2026-11-29 20:07 UTC — X post + card for 2026-11-30 02:30 UTC "my commit history at 1am…" ✅
 - 2026-11-29 20:07 UTC — X post + card for 2026-11-30 11:15 UTC "why "café" sometimes shows up as "cafÃ©"…" ✅
 - 2026-11-29 22:03 UTC — reel **j8-commitfix** for 2026-11-30 21:30 UTC — Instagram ✅, YouTube ✅
+- 2026-12-01 01:26 UTC — reel **j11-nothingchanged** for 2026-12-01 21:30 UTC — Instagram ✅, YouTube ✅
+- 2026-12-01 01:26 UTC — reel **j13-nodemodules** for 2026-12-02 01:00 UTC — Instagram ✅, YouTube ✅
+- 2026-12-01 01:26 UTC — X post for 2026-12-01 02:30 UTC "what was the first programming language …" ✅
+- 2026-12-01 01:26 UTC — X post for 2026-12-01 11:15 UTC "every side project starts as "just a wee…" ✅
+- 2026-12-01 01:26 UTC — X post + card for 2026-12-01 23:00 UTC "a merge conflict isn't git breaking. it'…" ✅

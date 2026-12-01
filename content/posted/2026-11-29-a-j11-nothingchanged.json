@@ -42,5 +42,14 @@
   "captions": {
     "instagram": "\"I didn't change anything\": how git finds what you did.\ngit diff, then git bisect to find the exact commit.\n#git #programming #coding #developerlife #devhumor",
     "youtubeTitle": "\"I didn't change anything\" (git knows) #git"
+  },
+  "scheduledFor": "2026-12-01T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b0e225b80dc8b4d7f366b19",
+    "youtube": "6b0e225b68ba2a84bd362104"
   }
 }

@@ -71,5 +71,14 @@
   "captions": {
     "instagram": "SIM swap explained: why text codes are the weakest 2FA.\nUse an authenticator app or a passkey instead. A quick lesson from localhost.\n#cybersecurity #2fa #infosec #learntocode #techtips",
     "youtubeTitle": "Why text-message 2FA is the weakest kind #cybersecurity"
+  },
+  "scheduledFor": "2026-12-03T01:00:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b0ff233df958c3605377da3",
+    "youtube": "6b0ff2347118f07589845225"
   }
 }

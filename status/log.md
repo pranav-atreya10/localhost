@@ -76,3 +76,8 @@ Newest at the bottom.
 - 2026-12-01 01:26 UTC — X post for 2026-12-01 11:15 UTC "every side project starts as "just a wee…" ✅
 - 2026-12-01 01:26 UTC — X post + card for 2026-12-01 23:00 UTC "a merge conflict isn't git breaking. it'…" ✅
 - 2026-12-01 05:33 UTC — X post + card for 2026-12-02 02:30 UTC "me: closes the terminal the server on po…" ✅
+- 2026-12-02 10:25 UTC — reel **j12-consolelog** for 2026-12-02 21:30 UTC — Instagram ✅, YouTube ✅
+- 2026-12-02 10:25 UTC — reel **k1-twofactor** for 2026-12-03 01:00 UTC — Instagram ✅, YouTube ✅
+- 2026-12-02 10:25 UTC — X post for 2026-12-02 11:15 UTC "build in public: switched the reels from…" ✅
+- 2026-12-02 10:25 UTC — X post for 2026-12-02 23:00 UTC "what's the one keyboard shortcut you'd n…" ✅
+- 2026-12-02 10:25 UTC — X post for 2026-12-03 02:30 UTC "naming the variable: 20 minutes writing …" ✅

@@ -52,5 +52,14 @@
   "captions": {
     "instagram": "Stop debugging with console.log: use a breakpoint.\nPause the program and look at every variable.\n#javascript #webdev #programming #coding #developerlife",
     "youtubeTitle": "Stop debugging with console.log #javascript"
+  },
+  "scheduledFor": "2026-12-02T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b0ff2328d0b249d43bf8fcb",
+    "youtube": "6b0ff232df958c3605377d78"
   }
 }

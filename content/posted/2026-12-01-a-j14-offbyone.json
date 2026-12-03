@@ -51,5 +51,14 @@
   "captions": {
     "instagram": "Off-by-one errors: why your loop breaks on the last item.\nTen items means index 0 to 9. One equals sign, whole bug.\n#python #programming #coding #learntocode #debugging",
     "youtubeTitle": "Why your loop breaks on the last item #python"
+  },
+  "scheduledFor": "2026-12-03T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b118074b513ce2087283da6",
+    "youtube": "6b118074a4f6933b6cc70964"
   }
 }

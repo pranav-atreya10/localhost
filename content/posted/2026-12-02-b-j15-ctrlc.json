@@ -52,5 +52,14 @@
   "captions": {
     "instagram": "Infinite loop? Press Ctrl+C.\nIt sends an interrupt and most programs stop. Then fix the loop variable.\n#python #programming #coding #learntocode #terminal",
     "youtubeTitle": "Infinite loop? Press Ctrl+C (then fix this) #python"
+  },
+  "scheduledFor": "2026-12-04T01:00:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b118075b513ce2087283eb2",
+    "youtube": "6b1180760e91d24230d4a4ad"
   }
 }

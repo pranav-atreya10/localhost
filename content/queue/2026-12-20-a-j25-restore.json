@@ -1,0 +1,46 @@
+{
+  "id": "j25-restore",
+  "seriesBadge": "dev_pain · #25",
+  "voiceover": "You broke a file so badly you just want yesterday's version back. Don't retype it from memory. If you committed it before, run git restore and the file name. It throws away your changes to that file and brings back the last committed version. Careful, those changes are gone for good. Send this to whoever has ever made a file worse for three hours straight.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "You made it worse.",
+      "sub": "3 hours of 'fixes'"
+    },
+    {
+      "type": "code",
+      "at": "run git restore",
+      "title": "terminal",
+      "lines": [
+        "$ git restore app.js",
+        "✓ back to last commit",
+        "✗ your changes: gone"
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "statement",
+      "at": "Careful",
+      "big": "this can't be undone",
+      "small": "only for files you committed"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie",
+      "joke": "there's no\nplace like",
+      "accent": "127.0.0.1"
+    }
+  ],
+  "keywords": [
+    "restore",
+    "committed",
+    "version",
+    "changes"
+  ],
+  "captions": {
+    "instagram": "Broke a file? Get the last committed version back.\ngit restore <file>. Your uncommitted changes are gone, so be sure.\n#git #programming #coding #github #learntocode",
+    "youtubeTitle": "Undo changes to one file with git restore #git"
+  }
+}

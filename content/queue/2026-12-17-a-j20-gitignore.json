@@ -1,0 +1,45 @@
+{
+  "id": "j20-gitignore",
+  "seriesBadge": "dev_pain · #20",
+  "voiceover": "You added the file to gitignore, but git still tracks it. Every commit, there it is. That's because gitignore only ignores files git isn't already tracking. Once a file is committed, git keeps watching it. Run git rm cached and the file name. Git stops tracking it, but the file stays on your computer. Then commit. Send this to whoever has added the same line to gitignore five times.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Gitignore didn't ignore it.",
+      "sub": "modified: .env"
+    },
+    {
+      "type": "statement",
+      "at": "gitignore only ignores files",
+      "big": "only works on untracked files",
+      "small": "already committed = still tracked"
+    },
+    {
+      "type": "code",
+      "at": "Run git rm cached",
+      "title": "terminal",
+      "lines": [
+        "$ git rm --cached notes.txt",
+        "✓ untracked, still on disk",
+        "$ git commit -m \"stop tracking\""
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "gitignore",
+    "tracks",
+    "tracking",
+    "cached",
+    "commit"
+  ],
+  "captions": {
+    "instagram": "Gitignore not working? The file's already tracked.\ngit rm --cached <file>, then commit. The file stays on your computer.\n#git #github #programming #coding #learntocode",
+    "youtubeTitle": "Why .gitignore isn't ignoring your file #git"
+  }
+}

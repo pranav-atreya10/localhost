@@ -1,0 +1,48 @@
+{
+  "id": "j23-floatmath",
+  "seriesBadge": "dev_pain · #23",
+  "voiceover": "You type point one plus point two into JavaScript and it says point three zero zero zero, then a four way at the end. Your computer isn't broken. It stores numbers in binary, and point one can't be written exactly in binary, just like one third in decimal. Tiny rounding errors. So for money, don't use decimals. Store cents as whole numbers. Send this to whoever's shopping cart is off by a penny.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "0.1 + 0.2 isn't 0.3",
+      "sub": "0.30000000000000004"
+    },
+    {
+      "type": "statement",
+      "at": "It stores numbers in binary",
+      "big": "0.1 can't be exact in binary",
+      "small": "like 1/3 = 0.333... in decimal"
+    },
+    {
+      "type": "compare",
+      "at": "So for money",
+      "left": {
+        "label": "dollars as decimals",
+        "value": "0.1 + 0.2"
+      },
+      "right": {
+        "label": "cents as integers",
+        "value": "10 + 20 = 30"
+      },
+      "verdict": "use whole cents",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "JavaScript",
+    "binary",
+    "rounding",
+    "money",
+    "cents"
+  ],
+  "captions": {
+    "instagram": "Why 0.1 + 0.2 isn't 0.3 in JavaScript.\nBinary can't store 0.1 exactly. For money, use whole cents.\n#javascript #programming #coding #webdev #learntocode",
+    "youtubeTitle": "Why 0.1 + 0.2 != 0.3 in JavaScript #javascript"
+  }
+}

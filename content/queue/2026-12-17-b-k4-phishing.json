@@ -1,0 +1,72 @@
+{
+  "id": "k4-phishing",
+  "seriesBadge": "stay_safe · 3",
+  "voiceover": "You get an email: your account will be locked in twenty four hours, click here to verify. Your heart jumps. That rush is the point. Scam emails create urgency so you click before you think. Here's the habit that beats almost all of them. Don't click the email's link. Open a new tab, type the site's address yourself, and log in there. If something is really wrong with your account, you'll see it. Also check who sent it: the domain after the at sign, letter by letter. Send this to someone who clicks first and thinks later.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Your account will be locked.",
+      "sub": "verify within 24 hours"
+    },
+    {
+      "type": "statement",
+      "at": "Scam emails create urgency",
+      "big": "urgency is the trick",
+      "chips": [
+        "24 hours",
+        "act now",
+        "locked"
+      ]
+    },
+    {
+      "type": "compare",
+      "at": "Don't click the email's",
+      "left": {
+        "label": "click the email link",
+        "value": "could go anywhere"
+      },
+      "right": {
+        "label": "type the address yourself",
+        "value": "you know where you are"
+      },
+      "verdict": "go there yourself",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "list",
+      "at": "Also check who sent it",
+      "title": "before you trust it",
+      "items": [
+        {
+          "text": "type the site yourself",
+          "status": "ok"
+        },
+        {
+          "text": "read the sender's domain",
+          "status": "ok"
+        },
+        {
+          "text": "click because it's urgent",
+          "status": "bad"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "at": "Send this to",
+      "text": "slow down, then check",
+      "sub": "urgency is the scam"
+    }
+  ],
+  "keywords": [
+    "urgency",
+    "click",
+    "link",
+    "address",
+    "domain"
+  ],
+  "captions": {
+    "instagram": "The one habit that beats most scam emails.\nDon't click the link. Type the site's address yourself.\n#cybersecurity #phishing #internetsafety #scams #tech",
+    "youtubeTitle": "The habit that beats most scam emails #cybersecurity"
+  }
+}

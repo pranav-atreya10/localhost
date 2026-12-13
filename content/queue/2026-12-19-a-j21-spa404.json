@@ -1,0 +1,51 @@
+{
+  "id": "j21-spa404",
+  "seriesBadge": "dev_pain · #21",
+  "voiceover": "Your React site works. You click to the about page. Fine. Then you hit refresh, and it's a four oh four. Here's why. Clicking a link changes the page inside the browser. Refreshing asks the server for a file at slash about, and that file doesn't exist. The fix: tell your host to send index dot html for every route, and let your app handle the rest. Send this to whoever's site only works if you never press refresh.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Refresh. 404.",
+      "sub": "example.com/about"
+    },
+    {
+      "type": "compare",
+      "at": "Clicking a link changes",
+      "left": {
+        "label": "click a link",
+        "value": "app changes the page"
+      },
+      "right": {
+        "label": "refresh",
+        "value": "server looks for /about"
+      },
+      "verdict": "no /about file",
+      "verdictTone": "bad"
+    },
+    {
+      "type": "flow",
+      "at": "tell your host",
+      "title": "the fix",
+      "nodes": [
+        "any route",
+        "send index.html",
+        "app shows the page"
+      ]
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "refresh",
+    "server",
+    "route",
+    "index"
+  ],
+  "captions": {
+    "instagram": "Your React site 404s on refresh? Here's why.\nSet your host to serve index.html for every route.\n#react #webdev #javascript #frontend #coding",
+    "youtubeTitle": "Why your React site 404s on refresh #react"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "j24-frontendkey",
+  "seriesBadge": "dev_pain · #24",
+  "voiceover": "You put your AI API key in your website's JavaScript so the chatbot works. It works great. The problem: anything sent to the browser, anyone can read. Open dev tools, and there's your key. Someone copies it and runs up your bill. The fix: keep the key on a server. Your site asks your server, your server calls the API. The key never reaches the browser. Send this to whoever just shipped a chatbot this weekend.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Your API key is public.",
+      "sub": "const KEY = \"sk-...\""
+    },
+    {
+      "type": "statement",
+      "at": "anything sent to the browser",
+      "big": "the browser shows everything",
+      "small": "dev tools → sources → your key"
+    },
+    {
+      "type": "flow",
+      "at": "keep the key on a server",
+      "title": "the fix",
+      "nodes": [
+        "your site",
+        "your server (has the key)",
+        "the API"
+      ]
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "key",
+    "browser",
+    "server",
+    "API"
+  ],
+  "captions": {
+    "instagram": "Never put an API key in frontend code.\nAnyone can read it in dev tools. Keep it on a server.\n#webdev #javascript #ai #coding #cybersecurity",
+    "youtubeTitle": "Your API key isn't hidden in JavaScript #webdev"
+  }
+}

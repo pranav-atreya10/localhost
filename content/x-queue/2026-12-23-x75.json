@@ -1,0 +1,8 @@
+{
+  "text": "0.1 + 0.2 in javascript is 0.30000000000000004.\nbinary can't store 0.1 exactly, so tiny rounding errors show up.\nfor money, store whole cents, not decimals.",
+  "card": {
+    "type": "statement",
+    "big": "0.1 + 0.2 = 0.30000000000000004",
+    "small": "use whole cents for money"
+  }
+}

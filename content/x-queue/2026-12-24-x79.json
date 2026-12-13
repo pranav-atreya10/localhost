@@ -1,0 +1,17 @@
+{
+  "text": "scam emails all use the same trick: urgency.\n\"locked in 24 hours\" is there so you click before you think.\ndon't click. open a new tab and type the site yourself.",
+  "card": {
+    "type": "list",
+    "title": "before you click",
+    "items": [
+      {
+        "text": "type the site yourself",
+        "status": "ok"
+      },
+      {
+        "text": "click because it's urgent",
+        "status": "bad"
+      }
+    ]
+  }
+}

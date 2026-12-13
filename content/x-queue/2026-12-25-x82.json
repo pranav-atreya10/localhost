@@ -1,0 +1,12 @@
+{
+  "text": "anything you put in frontend javascript, anyone can read.\nthat includes api keys.\nkeep keys on a server and let your site call the server.",
+  "card": {
+    "type": "flow",
+    "title": "keep keys safe",
+    "nodes": [
+      "your site",
+      "your server (key)",
+      "the API"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "text": "your browser keeps old copies of files so pages load faster.\nthat's why your css change \"didn't work.\"\nhard refresh: ctrl+shift+r (cmd+shift+r on mac).",
+  "card": {
+    "type": "compare",
+    "left": {
+      "label": "windows",
+      "value": "ctrl+shift+r"
+    },
+    "right": {
+      "label": "mac",
+      "value": "cmd+shift+r"
+    },
+    "verdict": "hard refresh",
+    "verdictTone": "ok"
+  }
+}

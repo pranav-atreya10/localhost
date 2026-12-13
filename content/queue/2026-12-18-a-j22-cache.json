@@ -1,0 +1,47 @@
+{
+  "id": "j22-cache",
+  "seriesBadge": "dev_pain · #22",
+  "voiceover": "You changed the CSS, saved, refreshed, and nothing changed. You change it again. Still nothing. Your code is fine. Your browser kept the old file to load pages faster. That's the cache. Do a hard refresh: control shift R, or command shift R on a Mac. It skips the saved copy and grabs the new one. Send this to whoever just rewrote working CSS three times.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "You saved. Nothing changed.",
+      "sub": "color: red; /* still blue */"
+    },
+    {
+      "type": "statement",
+      "at": "Your browser kept the old file",
+      "big": "it's the cache",
+      "small": "the old copy loads faster"
+    },
+    {
+      "type": "compare",
+      "at": "Do a hard refresh",
+      "left": {
+        "label": "windows / linux",
+        "value": "ctrl + shift + r"
+      },
+      "right": {
+        "label": "mac",
+        "value": "cmd + shift + r"
+      },
+      "verdict": "skips the saved copy",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "CSS",
+    "cache",
+    "hard",
+    "refresh"
+  ],
+  "captions": {
+    "instagram": "Changed your CSS and nothing happened?\nIt's the cache. Hard refresh: Ctrl+Shift+R (Cmd+Shift+R on Mac).\n#css #webdev #frontend #coding #devlife",
+    "youtubeTitle": "CSS not updating? Do this #webdev"
+  }
+}

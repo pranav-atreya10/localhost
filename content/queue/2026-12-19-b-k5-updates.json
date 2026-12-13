@@ -1,0 +1,72 @@
+{
+  "id": "k5-updates",
+  "seriesBadge": "stay_safe · 4",
+  "voiceover": "You hit remind me tomorrow on that update. For the fortieth time. Here's what you're putting off. When a security hole is found, the company fixes it and ships an update, and the fix is often public. Attackers read it too, then go after devices that haven't updated yet. So the riskiest time is right after a fix comes out. Turn on automatic updates for your phone, laptop and browser, and restart when they ask. Send this to the friend with forty notifications saying update available.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Remind me tomorrow. Again.",
+      "sub": "update available (40)"
+    },
+    {
+      "type": "flow",
+      "at": "When a security hole is found",
+      "title": "what happens",
+      "nodes": [
+        "bug found",
+        "fix shipped",
+        "attackers study it",
+        "old versions targeted"
+      ]
+    },
+    {
+      "type": "compare",
+      "at": "So the riskiest time",
+      "left": {
+        "label": "updated",
+        "value": "hole closed"
+      },
+      "right": {
+        "label": "not updated",
+        "value": "known hole, open"
+      },
+      "verdict": "update soon",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "list",
+      "at": "Turn on automatic updates",
+      "title": "do this",
+      "items": [
+        {
+          "text": "auto updates: phone",
+          "status": "ok"
+        },
+        {
+          "text": "auto updates: laptop + browser",
+          "status": "ok"
+        },
+        {
+          "text": "remind me tomorrow",
+          "status": "bad"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "at": "Send this to",
+      "text": "updates close known holes",
+      "sub": "turn on auto updates"
+    }
+  ],
+  "keywords": [
+    "update",
+    "security",
+    "fix",
+    "automatic"
+  ],
+  "captions": {
+    "instagram": "Why you shouldn't skip updates.\nOnce a fix ships, attackers target devices that haven't updated.\n#cybersecurity #tech #infosec #internetsafety #updates",
+    "youtubeTitle": "Why skipping updates is risky #cybersecurity"
+  }
+}

@@ -49,5 +49,14 @@
   "captions": {
     "instagram": "Your commit messages say a lot about you.\nWrite them as what the commit does, starting with a verb.\n#git #coding #programming #codinghumor #devlife",
     "youtubeTitle": "Stop writing commit messages like this #git"
+  },
+  "scheduledFor": "2026-12-14T17:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b1f1592cc218f1d97ce7a3a",
+    "youtube": "6b1f15935f81751efe313904"
   }
 }

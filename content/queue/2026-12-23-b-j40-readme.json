@@ -1,0 +1,52 @@
+{
+  "id": "j40-readme",
+  "seriesBadge": "dev_pain · #40",
+  "voiceover": "You open your old project from three months ago and have no idea how to run it. Which command? Which version? Past you didn't leave a note. A README fixes that. Three things are enough: what the project does, how to install it, and the exact command to run it. Five minutes now saves an hour later, and it's the first thing recruiters see on your GitHub. Send this to whoever has ten repos with no README.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "How do I run this?",
+      "sub": "my own project, 3 months later"
+    },
+    {
+      "type": "list",
+      "at": "Three things are enough",
+      "title": "README.md",
+      "items": [
+        {
+          "text": "what it does",
+          "status": "ok"
+        },
+        {
+          "text": "how to install",
+          "status": "ok"
+        },
+        {
+          "text": "the command to run it",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "at": "it's the first thing recruiters see",
+      "big": "recruiters read it first",
+      "small": "your GitHub's front page"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "project",
+    "README",
+    "install",
+    "command"
+  ],
+  "captions": {
+    "instagram": "Can't remember how to run your old project?\nA 3-part README fixes it (and recruiters read it).\n#github #programming #coding #learntocode #developer",
+    "youtubeTitle": "The 3-line README every project needs #github"
+  }
+}

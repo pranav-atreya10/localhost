@@ -1,0 +1,47 @@
+{
+  "id": "j39-ports",
+  "seriesBadge": "dev_pain · #39",
+  "voiceover": "You run two projects and the second one says port three thousand is already in use. A port is like a door number on your computer. Only one program can listen on each door. Either stop the other server, or run this one on a different port, like three thousand one. Most dev servers let you set it with a flag or a PORT environment variable. Send this to whoever has five servers running and forgot about all of them.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Port 3000 is taken.",
+      "sub": "EADDRINUSE"
+    },
+    {
+      "type": "statement",
+      "at": "A port is like a door number",
+      "big": "one program per port",
+      "small": "localhost:3000 = door 3000"
+    },
+    {
+      "type": "compare",
+      "at": "Either stop the other server",
+      "left": {
+        "label": "option 1",
+        "value": "stop the other one"
+      },
+      "right": {
+        "label": "option 2",
+        "value": "use port 3001"
+      },
+      "verdict": "both work",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "port",
+    "door",
+    "server",
+    "PORT"
+  ],
+  "captions": {
+    "instagram": "\"Port already in use\" explained.\nOne program per port. Stop the other one or pick a new port.\n#webdev #programming #coding #javascript #learntocode",
+    "youtubeTitle": "Port already in use? Here's why #webdev"
+  }
+}

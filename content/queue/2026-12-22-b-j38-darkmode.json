@@ -1,0 +1,45 @@
+{
+  "id": "j38-darkmode",
+  "seriesBadge": "dev_pain · #38",
+  "voiceover": "Your site looks great, then you open it on your phone in dark mode and it's white text on a white box. The browser can tell you what the user prefers. In CSS, use a media query called prefers color scheme dark, and set your dark colors inside it. Even better, keep your colors in CSS variables so you only swap them in one place. Send this to whoever has only ever tested in light mode.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "White text. White box.",
+      "sub": "dark mode said hi"
+    },
+    {
+      "type": "code",
+      "at": "In CSS",
+      "title": "style.css",
+      "lines": [
+        "@media (prefers-color-scheme: dark) {",
+        "  :root { --bg: #0b0b0b;",
+        "          --text: #eee; }",
+        "}"
+      ],
+      "highlight": 0
+    },
+    {
+      "type": "statement",
+      "at": "keep your colors in CSS variables",
+      "big": "colors in variables",
+      "small": "swap them in one place"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "dark",
+    "mode",
+    "CSS",
+    "variables"
+  ],
+  "captions": {
+    "instagram": "Your site in dark mode might be broken.\nUse prefers-color-scheme + CSS variables.\n#css #webdev #frontend #coding #learntocode",
+    "youtubeTitle": "Support dark mode in 4 lines of CSS #css"
+  }
+}

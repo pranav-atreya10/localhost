@@ -1,0 +1,47 @@
+{
+  "id": "j37-copypaste",
+  "seriesBadge": "dev_pain · #37",
+  "voiceover": "You copied a fix from a forum answer, it worked, and you have no idea why. Two weeks later it breaks and you can't fix it. Here's the rule. Before you paste code, read it line by line and make sure you can say what each line does. If you can't, look up the part you don't get first. Pasting is fine. Pasting blind is the bug. Send this to whoever's code is fifty percent forum answers.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Copied it. It works. Why?",
+      "sub": "// from a 2014 answer"
+    },
+    {
+      "type": "statement",
+      "at": "Before you paste code",
+      "big": "read it before you paste it",
+      "small": "can you explain every line?"
+    },
+    {
+      "type": "compare",
+      "at": "Pasting is fine",
+      "left": {
+        "label": "paste + read",
+        "value": "you can fix it later"
+      },
+      "right": {
+        "label": "paste blind",
+        "value": "future you is stuck"
+      },
+      "verdict": "understand, then paste",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "copied",
+    "paste",
+    "line",
+    "read"
+  ],
+  "captions": {
+    "instagram": "Copy-pasting code? Read it first.\nIf you can't explain a line, look it up before you ship it.\n#programming #coding #learntocode #developer #codinghumor",
+    "youtubeTitle": "The rule for copy-pasting code #coding"
+  }
+}

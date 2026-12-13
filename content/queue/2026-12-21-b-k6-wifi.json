@@ -1,0 +1,68 @@
+{
+  "id": "k6-wifi",
+  "seriesBadge": "stay_safe · 5",
+  "voiceover": "You're on the free coffee shop wifi and you're about to log in to something. Is that safe? Mostly, if the site uses HTTPS, because what you send is encrypted between you and the site. The bigger risk is the network itself. Fake hotspots use names like Free Cafe WiFi to look real. So ask staff for the exact network name, turn off auto join for open networks, and keep your phone and laptop updated. Send this to the friend who joins every free network.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Free wifi. Logging in.",
+      "sub": "Free_Cafe_WiFi"
+    },
+    {
+      "type": "statement",
+      "at": "if the site uses HTTPS",
+      "big": "HTTPS encrypts what you send",
+      "small": "between you and the site"
+    },
+    {
+      "type": "compare",
+      "at": "Fake hotspots",
+      "left": {
+        "label": "real",
+        "value": "Cafe_Guest"
+      },
+      "right": {
+        "label": "fake",
+        "value": "Free_Cafe_WiFi"
+      },
+      "verdict": "names can be copied",
+      "verdictTone": "bad"
+    },
+    {
+      "type": "list",
+      "at": "So ask staff",
+      "title": "on public wifi",
+      "items": [
+        {
+          "text": "ask for the exact name",
+          "status": "ok"
+        },
+        {
+          "text": "turn off auto join",
+          "status": "ok"
+        },
+        {
+          "text": "join any open network",
+          "status": "bad"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "at": "Send this to",
+      "text": "check the network, not just the site",
+      "sub": "public wifi basics"
+    }
+  ],
+  "keywords": [
+    "wifi",
+    "HTTPS",
+    "encrypted",
+    "hotspots",
+    "network"
+  ],
+  "captions": {
+    "instagram": "Is public wifi safe? Here's the real risk.\nHTTPS protects the data. Fake hotspots are the trap.\n#cybersecurity #wifi #internetsafety #tech #infosec",
+    "youtubeTitle": "Is free public wifi safe? #cybersecurity"
+  }
+}

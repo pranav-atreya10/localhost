@@ -1,0 +1,53 @@
+{
+  "id": "j36-branch",
+  "seriesBadge": "dev_pain · #36",
+  "voiceover": "You want to try a risky change, but your project finally works and you're scared to break it. Don't copy the whole folder. Make a branch: git switch dash c, then a name. Experiment all you want. If it works, merge it back. If it doesn't, switch back to main and everything is exactly how you left it. Send this to whoever has a folder called project backup two.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "It works. Don't touch it.",
+      "sub": "project_backup_2/"
+    },
+    {
+      "type": "code",
+      "at": "Make a branch",
+      "title": "terminal",
+      "lines": [
+        "$ git switch -c try-dark-mode",
+        "// experiment here",
+        "$ git switch main",
+        "✓ main untouched"
+      ],
+      "highlight": 0
+    },
+    {
+      "type": "compare",
+      "at": "If it works",
+      "left": {
+        "label": "it works",
+        "value": "merge it"
+      },
+      "right": {
+        "label": "it doesn't",
+        "value": "switch back"
+      },
+      "verdict": "main stays safe",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "branch",
+    "switch",
+    "merge",
+    "main"
+  ],
+  "captions": {
+    "instagram": "Scared to break your working code? Use a branch.\ngit switch -c <name>, experiment, merge or walk away.\n#git #github #programming #coding #learntocode",
+    "youtubeTitle": "Stop copying your project folder. Use a branch #git"
+  }
+}

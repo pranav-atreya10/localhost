@@ -1,0 +1,53 @@
+{
+  "id": "j26-commits",
+  "seriesBadge": "dev_pain · #26",
+  "voiceover": "Your commit history on day one: fix. Fix two. Asdf. Please work. Then you need to find the commit that broke everything, and you can't. Here's the trick. Write each message as what the commit does, starting with a verb. Add login button. Fix empty cart crash. Now you can scan your history in seconds. Send this to whoever has a commit called please work.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Your commit messages.",
+      "sub": "fix, fix 2, asdf"
+    },
+    {
+      "type": "code",
+      "at": "Then you need to find",
+      "title": "git log",
+      "lines": [
+        "asdf",
+        "fix 2",
+        "fix",
+        "✗ which one broke it?"
+      ],
+      "highlight": 3
+    },
+    {
+      "type": "compare",
+      "at": "Write each message",
+      "left": {
+        "label": "before",
+        "value": "fix 2"
+      },
+      "right": {
+        "label": "after",
+        "value": "Fix empty cart crash"
+      },
+      "verdict": "start with a verb",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "commit",
+    "history",
+    "verb",
+    "scan"
+  ],
+  "captions": {
+    "instagram": "Your commit messages say a lot about you.\nWrite them as what the commit does, starting with a verb.\n#git #coding #programming #codinghumor #devlife",
+    "youtubeTitle": "Stop writing commit messages like this #git"
+  }
+}

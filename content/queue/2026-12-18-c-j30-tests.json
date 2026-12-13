@@ -1,0 +1,47 @@
+{
+  "id": "j30-tests",
+  "seriesBadge": "dev_pain · #30",
+  "voiceover": "You said you'd add tests later. Later never came. Then the same bug you fixed last month came back. Here's the smallest habit that helps: every time you fix a bug, write one test that would have caught it. It's called a regression test. If the bug ever returns, the test fails before your users notice. Send this to whoever has fixed the same bug twice.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "The bug came back.",
+      "sub": "// I'll add tests later"
+    },
+    {
+      "type": "statement",
+      "at": "every time you fix a bug",
+      "big": "fix a bug, add one test",
+      "small": "a regression test"
+    },
+    {
+      "type": "compare",
+      "at": "If the bug ever returns",
+      "left": {
+        "label": "no test",
+        "value": "users find it"
+      },
+      "right": {
+        "label": "one test",
+        "value": "you find it first"
+      },
+      "verdict": "one test per fix",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "tests",
+    "bug",
+    "regression",
+    "fails"
+  ],
+  "captions": {
+    "instagram": "Fixed the same bug twice? Do this.\nEvery bug fix gets one test that would have caught it.\n#programming #coding #softwareengineering #testing #devlife",
+    "youtubeTitle": "The habit that stops bugs coming back #coding"
+  }
+}

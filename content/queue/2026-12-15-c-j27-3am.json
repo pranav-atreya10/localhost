@@ -1,0 +1,57 @@
+{
+  "id": "j27-3am",
+  "seriesBadge": "dev_pain · #27",
+  "voiceover": "It's three a.m. Your commits are getting shorter, you're talking to your code out loud, and it finally works, but you don't know why. Here's the move. Commit it, close the laptop, and review it in the morning before you push. Tired brains write confident bugs, and fresh eyes catch them in minutes. Send this to whoever is coding right now instead of sleeping.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "It's 3am. It works.",
+      "sub": "you don't know why"
+    },
+    {
+      "type": "list",
+      "at": "Your commits are getting shorter",
+      "title": "signs it's 3am",
+      "items": [
+        {
+          "text": "commits: \"fix\"",
+          "status": "bad"
+        },
+        {
+          "text": "talking to your code",
+          "status": "bad"
+        },
+        {
+          "text": "works, no idea why",
+          "status": "bad"
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "at": "Commit it",
+      "title": "the move",
+      "nodes": [
+        "commit",
+        "close the laptop",
+        "review in the morning",
+        "then push"
+      ]
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "commits",
+    "review",
+    "morning",
+    "bugs"
+  ],
+  "captions": {
+    "instagram": "Coding at 3am? Do this before you push.\nCommit, sleep, review with fresh eyes.\n#coding #programming #codinghumor #developer #devlife",
+    "youtubeTitle": "Coding at 3am? Do this first #coding"
+  }
+}

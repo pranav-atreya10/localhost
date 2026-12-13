@@ -1,0 +1,45 @@
+{
+  "id": "j32-grep",
+  "seriesBadge": "dev_pain · #32",
+  "voiceover": "You renamed a function and now something somewhere is broken. You open every file one by one. Don't. In the terminal, run grep dash r n, then the function name in quotes, then a dot. It searches every file in the folder and prints each match with its file name and line number. Send this to whoever is opening files one by one right now.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Where is it used?",
+      "sub": "opening file 14 of 60"
+    },
+    {
+      "type": "code",
+      "at": "In the terminal",
+      "title": "terminal",
+      "lines": [
+        "$ grep -rn \"getUser\" .",
+        "src/api.js:12",
+        "src/app.js:48",
+        "✓ every match + line"
+      ],
+      "highlight": 0
+    },
+    {
+      "type": "statement",
+      "at": "It searches every file",
+      "big": "-r every file, -n line numbers",
+      "small": "run it from your project folder"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "function",
+    "grep",
+    "search",
+    "line"
+  ],
+  "captions": {
+    "instagram": "Find every place a function is used in 1 second.\ngrep -rn \"name\" .\n#terminal #programming #coding #webdev #learntocode",
+    "youtubeTitle": "Find anything in your code with grep #terminal"
+  }
+}

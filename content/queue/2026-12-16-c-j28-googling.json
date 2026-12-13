@@ -1,0 +1,47 @@
+{
+  "id": "j28-googling",
+  "seriesBadge": "dev_pain · #28",
+  "voiceover": "Year one of coding, you google: my code doesn't work. Zero useful results. Year three, you copy the exact error message, put it in quotes, and add the language. Quotes tell the search engine to match those exact words, so you land on people who had your exact problem. Send this to whoever just searched why is python broken.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "How you google errors.",
+      "sub": "year 1 vs year 3"
+    },
+    {
+      "type": "compare",
+      "at": "Year three",
+      "left": {
+        "label": "year 1",
+        "value": "my code doesn't work"
+      },
+      "right": {
+        "label": "year 3",
+        "value": "\"TypeError: x is undefined\" js"
+      },
+      "verdict": "exact error + quotes",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "statement",
+      "at": "Quotes tell the search engine",
+      "big": "quotes = exact match",
+      "small": "find people with your exact bug"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "google",
+    "error",
+    "quotes",
+    "exact"
+  ],
+  "captions": {
+    "instagram": "How to google a coding error properly.\nExact error message, in quotes, plus the language.\n#coding #programming #learntocode #developer #codinghumor",
+    "youtubeTitle": "Google coding errors like a senior dev #coding"
+  }
+}

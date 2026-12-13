@@ -1,0 +1,52 @@
+{
+  "id": "j33-envexample",
+  "seriesBadge": "dev_pain · #33",
+  "voiceover": "Your friend clones your project and it crashes instantly. Missing environment variables. They don't know which ones you need, and you can't send them your keys. The fix: add a file called dot env dot example with every variable name and the values left blank. Commit that file. Never commit the real dot env. Send this to whoever's project only runs on their laptop.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Cloned it. Crashed.",
+      "sub": "Error: API_KEY is undefined"
+    },
+    {
+      "type": "code",
+      "at": "add a file called",
+      "title": ".env.example",
+      "lines": [
+        "API_KEY=",
+        "DATABASE_URL=",
+        "// names only, no values"
+      ],
+      "highlight": 2
+    },
+    {
+      "type": "compare",
+      "at": "Commit that file",
+      "left": {
+        "label": ".env.example",
+        "value": "commit it"
+      },
+      "right": {
+        "label": ".env",
+        "value": "never commit"
+      },
+      "verdict": "names yes, secrets no",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "environment",
+    "variables",
+    "example",
+    "commit"
+  ],
+  "captions": {
+    "instagram": "Your project only runs on your laptop? Add this file.\n.env.example lists variable names with no values.\n#webdev #programming #coding #github #learntocode",
+    "youtubeTitle": "Why every project needs .env.example #webdev"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "j35-reopentab",
+  "seriesBadge": "dev_pain · #35",
+  "voiceover": "You finally found the one page that explains your bug, and you closed the tab by accident. Don't dig through your history. Press control shift T, or command shift T on a Mac. Your browser reopens the last tab you closed. Press it again to keep reopening older tabs, in order. Works in Chrome, Firefox and Edge. Send this to whoever has ninety tabs open right now.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "You closed the tab.",
+      "sub": "the one that had the answer"
+    },
+    {
+      "type": "compare",
+      "at": "Press control shift T",
+      "left": {
+        "label": "windows / linux",
+        "value": "ctrl + shift + t"
+      },
+      "right": {
+        "label": "mac",
+        "value": "cmd + shift + t"
+      },
+      "verdict": "reopens the last tab",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "statement",
+      "at": "Press it again",
+      "big": "press again for older tabs",
+      "small": "in the order you closed them"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "tab",
+    "control",
+    "shift",
+    "reopens"
+  ],
+  "captions": {
+    "instagram": "Closed the tab with the answer? Get it back.\nCtrl+Shift+T (Cmd+Shift+T on Mac).\n#coding #productivity #programming #techtips #devlife",
+    "youtubeTitle": "Reopen a closed tab instantly #techtips"
+  }
+}

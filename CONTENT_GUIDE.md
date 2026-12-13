@@ -33,7 +33,7 @@ Ratio: **about 5 joke → shirt reels for every 2 lesson reels**. We post 2 reel
 - **Lesson reel**: the old format (security-with-stakes topics like b2-salting do best: something at stake, a compare scene early, 85–115 words). It can end on `end` or `shirt`. Make lessons stand-alone or a complete series. Never queue a part 2 without its part 1.
 
 ## Reel file: `content/queue/YYYY-MM-DD-<a|b>-<id>.json`
-File names sort = posting order. **Two reels per day**: `-a-` posts 4:30pm ET, `-b-` posts 8pm ET.
+File names sort = posting order. **Three reels per day**: `-c-` posts 12:30pm ET, `-a-` posts 4:30pm ET, `-b-` posts 8pm ET (a slot with no matching letter takes the oldest reel).
 Run **two series in parallel**: series 1 always takes the `a` slot, series 2 always takes the `b` slot
 (e.g. 2026-11-24-a-… = series 1 part 1, 2026-11-24-b-… = series 2 part 1). Keep at least 14 reels queued.
 
@@ -125,7 +125,7 @@ Slides are rendered as 1080×1920 JPEGs (TikTok rejects PNG) by `pipeline/slides
 - Preview locally: `REMOTION_BROWSER=/path/to/chrome node pipeline/slides.mjs --all`.
 
 ## Instagram carousel file: `content/ig-queue/YYYY-MM-DD-<a|b>-<id>.json`
-**Two Instagram feed carousels a day** (12:30pm and 6:30pm ET), on top of the two reels. Same JSON shape and slide types as the
+**Paused (Dec 13, 2026): carousels got almost no views, so we post reels instead.** To turn them back on, add times to `instagramCarousel` in config.json. When on, they post on top of the reels. Same JSON shape and slide types as the
 TikTok carousels above (validated the same way). Slides render in the reel look and are cropped to 1080×1350 (4:5) into `media/ig/`,
 hosted on GitHub Pages, and posted through Buffer. File names sort = posting order. Keep at least 6 queued.
 Mix: transformations and dev-pain listicles (shareable) plus "60s lesson" tutorials and "stay safe" posts (saveable). Last slide = `shirt`, front only.

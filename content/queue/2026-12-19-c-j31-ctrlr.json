@@ -1,0 +1,57 @@
+{
+  "id": "j31-ctrlr",
+  "seriesBadge": "dev_pain · #31",
+  "voiceover": "You need that long terminal command you ran yesterday, so you press the up arrow. Fifty times. Stop. Press control R and start typing any part of the command. The terminal searches your history as you type. Press control R again to jump to older matches, and enter to run it. Works in bash and zsh. Send this to whoever just pressed the up arrow fifty times.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Up arrow. Fifty times.",
+      "sub": "↑ ↑ ↑ ↑ ↑"
+    },
+    {
+      "type": "code",
+      "at": "Press control R",
+      "title": "terminal",
+      "lines": [
+        "(reverse-i-search)`dock':",
+        "docker compose up --build",
+        "✓ found it"
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "list",
+      "at": "Press control R again",
+      "title": "keys",
+      "items": [
+        {
+          "text": "ctrl + r: search history",
+          "status": "ok"
+        },
+        {
+          "text": "ctrl + r again: older",
+          "status": "ok"
+        },
+        {
+          "text": "enter: run it",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "terminal",
+    "control",
+    "history",
+    "search"
+  ],
+  "captions": {
+    "instagram": "Stop pressing the up arrow 50 times.\nCtrl+R searches your terminal history.\n#terminal #linux #programming #coding #learntocode",
+    "youtubeTitle": "The terminal shortcut you need: Ctrl+R #terminal"
+  }
+}

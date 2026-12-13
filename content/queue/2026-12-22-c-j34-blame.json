@@ -1,0 +1,44 @@
+{
+  "id": "j34-blame",
+  "seriesBadge": "dev_pain · #34",
+  "voiceover": "You find the worst code you've ever seen and ask, who wrote this? Run git blame and the file name. It shows who last changed every line, when, and in which commit. You scroll to the line. It was you. Three weeks ago. At least now you can open that commit and see why you did it. Send this to whoever has roasted their own code.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Who wrote this?",
+      "sub": "// TODO: fix later (lol)"
+    },
+    {
+      "type": "code",
+      "at": "Run git blame",
+      "title": "terminal",
+      "lines": [
+        "$ git blame app.js",
+        "a3f9c1 (you  3 weeks ago) 42:",
+        "  if (x == true == true)"
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "statement",
+      "at": "It was you",
+      "big": "it was you.",
+      "small": "3 weeks ago"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "blame",
+    "line",
+    "commit",
+    "you"
+  ],
+  "captions": {
+    "instagram": "Who wrote this terrible code? git blame knows.\nSpoiler: it was you.\n#git #codinghumor #programming #coding #devlife",
+    "youtubeTitle": "git blame: who wrote this? (it was you) #git"
+  }
+}

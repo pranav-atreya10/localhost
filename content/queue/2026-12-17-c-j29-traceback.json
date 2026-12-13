@@ -1,0 +1,45 @@
+{
+  "id": "j29-traceback",
+  "seriesBadge": "dev_pain · #29",
+  "voiceover": "Your Python script crashes and dumps forty lines of red text, so you panic and scroll to the top. Wrong end. Read a Python traceback from the bottom up. The last line tells you what went wrong. The lines just above it tell you which file and line number it happened on. Start with the last line that points at your own file. Send this to whoever still reads errors top to bottom.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Forty lines of red.",
+      "sub": "Traceback (most recent call last)"
+    },
+    {
+      "type": "statement",
+      "at": "Read a Python traceback",
+      "big": "read it bottom up",
+      "small": "most recent call last"
+    },
+    {
+      "type": "code",
+      "at": "The last line tells you",
+      "title": "traceback",
+      "lines": [
+        "File \"app.py\", line 12",
+        "  total = price + tax",
+        "TypeError: str + int",
+        "✓ line 12, wrong types"
+      ],
+      "highlight": 2
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "Python",
+    "traceback",
+    "bottom",
+    "line"
+  ],
+  "captions": {
+    "instagram": "How to read a Python error in 5 seconds.\nBottom line = what broke. Just above = where.\n#python #programming #coding #learntocode #debugging",
+    "youtubeTitle": "Read Python errors bottom up #python"
+  }
+}

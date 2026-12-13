@@ -2,7 +2,7 @@
 // Needs env BUFFER_API_KEY. Run after make.mjs and after the video is live on GitHub Pages.
 import fs from 'node:fs';
 import path from 'node:path';
-import {ROOT, OUT, POSTED, X_QUEUE, X_POSTED, TT_QUEUE, TT_POSTED, config, listJson, readJson, writeJson, log, validateX, validateTT, openXSlots, openTTSlots, cardName, slideName} from './lib.mjs';
+import {ROOT, OUT, POSTED, X_QUEUE, X_POSTED, TT_QUEUE, TT_POSTED, IG_QUEUE, IG_POSTED, config, listJson, readJson, writeJson, log, validateX, validateTT, openXSlots, openTTSlots, openIGSlots, cardName, slideName, igSlideName} from './lib.mjs';
 
 const KEY = process.env.BUFFER_API_KEY;
 if (!KEY) throw new Error('BUFFER_API_KEY is not set');
@@ -212,6 +212,44 @@ for (const dueAt of tt ? ttSlots : []) {
     log(`TikTok carousel **${item.id}** (${urls.length} slides) for ${dueAt.slice(0, 16).replace('T', ' ')} UTC ✅`);
   } catch (e) {
     failures.push(`TikTok: ${e.message}`);
+    break;
+  }
+}
+
+// ---------- Instagram carousels ----------
+const igc = byService('instagram');
+for (const dueAt of igc ? openIGSlots() : []) {
+  const q = listJson(IG_QUEUE);
+  if (!q.length) {
+    console.log('Instagram carousel queue is empty.');
+    break;
+  }
+  const file = q[0];
+  const item = readJson(path.join(IG_QUEUE, file));
+  const errs = validateTT(item);
+  if (errs.length) {
+    failures.push(`Instagram carousel ${file}: ${errs.join(', ')}`);
+    writeJson(path.join(IG_POSTED, 'FAILED-' + file), {...item, errors: errs});
+    fs.rmSync(path.join(IG_QUEUE, file));
+    continue;
+  }
+  const urls = item.slides.map((_, i) => `${config.pagesBase}/ig/${igSlideName(file, i + 1)}`);
+  try {
+    for (const u of urls) await waitForUrl(u);
+    const bufferId = await createPost({
+      channelId: igc.id,
+      text: item.caption,
+      schedulingType: 'automatic',
+      mode: 'customScheduled',
+      dueAt,
+      assets: urls.map((url) => ({image: {url}})),
+      metadata: {instagram: {type: 'post', shouldShareToFeed: true}},
+    });
+    writeJson(path.join(IG_POSTED, file), {...item, scheduledFor: dueAt, bufferId});
+    fs.rmSync(path.join(IG_QUEUE, file));
+    log(`Instagram carousel **${item.id}** (${urls.length} slides) for ${dueAt.slice(0, 16).replace('T', ' ')} UTC ✅`);
+  } catch (e) {
+    failures.push(`Instagram carousel: ${e.message}`);
     break;
   }
 }

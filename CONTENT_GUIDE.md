@@ -123,3 +123,10 @@ Slides are rendered as 1080×1920 JPEGs (TikTok rejects PNG) by `pipeline/slides
 - Mix per week: 3 transformations (day 1 vs day 100, junior vs senior, 9pm vs 3am), 2 listicles ("5 signs you're…"), 2 tutorials (60-second lesson, like b2-salting).
 - Captions: TikTok drops line breaks, so write one flowing line. Don't write "#4" in text (it counts as a hashtag).
 - Preview locally: `REMOTION_BROWSER=/path/to/chrome node pipeline/slides.mjs --all`.
+
+## Instagram carousel file: `content/ig-queue/YYYY-MM-DD-<a|b>-<id>.json`
+**Two Instagram feed carousels a day** (12:30pm and 6:30pm ET), on top of the two reels. Same JSON shape and slide types as the
+TikTok carousels above (validated the same way). Slides render in the reel look and are cropped to 1080×1350 (4:5) into `media/ig/`,
+hosted on GitHub Pages, and posted through Buffer. File names sort = posting order. Keep at least 6 queued.
+Mix: transformations and dev-pain listicles (shareable) plus "60s lesson" tutorials and "stay safe" posts (saveable). Last slide = `shirt`, front only.
+Captions: keyword-first line, one line inviting a comment or a send, ≤ 5 hashtags, no links. Don't write "#3" in text: it counts as a hashtag.

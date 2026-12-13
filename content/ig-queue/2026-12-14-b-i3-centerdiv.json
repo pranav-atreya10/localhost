@@ -1,0 +1,49 @@
+{
+  "id": "i3-centerdiv",
+  "tag": "60s lesson",
+  "format": "tutorial",
+  "caption": "how to center a div, for real this time.\nsave this for the next time css wins.\n#css #webdev #frontend #learntocode #coding",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "center anything in css",
+      "sub": "3 lines. that's it."
+    },
+    {
+      "type": "statement",
+      "big": "style the parent, not the box",
+      "chips": [
+        "parent",
+        "child"
+      ]
+    },
+    {
+      "type": "code",
+      "title": "style.css",
+      "lines": [
+        ".parent {",
+        "  display: flex;",
+        "  justify-content: center;",
+        "  align-items: center;",
+        "}"
+      ],
+      "highlight": 2
+    },
+    {
+      "type": "code",
+      "title": "or with grid",
+      "lines": [
+        ".parent {",
+        "  display: grid;",
+        "  place-items: center;",
+        "}"
+      ],
+      "highlight": 2
+    },
+    {
+      "type": "shirt",
+      "item": "tee",
+      "line": "localhostwear.xyz"
+    }
+  ]
+}

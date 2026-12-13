@@ -1,6 +1,6 @@
 // Validates every queued reel and X post. Exit code 1 if anything is wrong.
 import path from 'node:path';
-import {QUEUE, POSTED, X_QUEUE, TT_QUEUE, TT_POSTED, listJson, readJson, validateReel, validateX, validateTT} from './lib.mjs';
+import {QUEUE, POSTED, X_QUEUE, TT_QUEUE, TT_POSTED, IG_QUEUE, IG_POSTED, listJson, readJson, validateReel, validateX, validateTT} from './lib.mjs';
 
 const postedIds = listJson(POSTED).map((f) => readJson(path.join(POSTED, f)).id);
 const ids = new Set();
@@ -24,6 +24,15 @@ const ttPosted = listJson(TT_POSTED).map((f) => readJson(path.join(TT_POSTED, f)
 for (const f of listJson(TT_QUEUE)) {
   const t = readJson(path.join(TT_QUEUE, f));
   const errs = validateTT(t, ttPosted);
+  if (ids.has(t.id)) errs.push(`duplicate id ${t.id}`);
+  ids.add(t.id);
+  console.log(errs.length ? `❌ ${f}: ${errs.join(', ')}` : `✅ ${f}`);
+  bad += errs.length;
+}
+const igPosted = listJson(IG_POSTED).map((f) => readJson(path.join(IG_POSTED, f)).id);
+for (const f of listJson(IG_QUEUE)) {
+  const t = readJson(path.join(IG_QUEUE, f));
+  const errs = validateTT(t, igPosted);
   if (ids.has(t.id)) errs.push(`duplicate id ${t.id}`);
   ids.add(t.id);
   console.log(errs.length ? `❌ ${f}: ${errs.join(', ')}` : `✅ ${f}`);

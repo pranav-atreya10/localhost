@@ -1,0 +1,43 @@
+{
+  "id": "i2-3amsigns",
+  "tag": "dev pain",
+  "format": "listicle",
+  "caption": "5 signs you code at 3am.\nhow many did you get? 👇\n#coding #programming #codinghumor #developer #devlife",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "5 signs you code at 3am",
+      "sub": "no judgment. ok, some judgment."
+    },
+    {
+      "type": "statement",
+      "big": "1. your commits get shorter",
+      "small": "\"fix\" \"fix\" \"fix\""
+    },
+    {
+      "type": "statement",
+      "big": "2. it works and you don't know why",
+      "small": "and you're not asking"
+    },
+    {
+      "type": "statement",
+      "big": "3. you talk to your code",
+      "small": "out loud. politely."
+    },
+    {
+      "type": "statement",
+      "big": "4. \"one more bug\"",
+      "small": "it's never one more bug"
+    },
+    {
+      "type": "statement",
+      "big": "5. the 9am code review",
+      "small": "who wrote this? (you did)"
+    },
+    {
+      "type": "shirt",
+      "item": "hoodie",
+      "line": "localhostwear.xyz"
+    }
+  ]
+}

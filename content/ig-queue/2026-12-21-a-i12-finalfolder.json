@@ -1,0 +1,44 @@
+{
+  "id": "i12-finalfolder",
+  "tag": "dev pain",
+  "format": "transformation",
+  "caption": "your project folder: day 1 vs the night before the deadline.\nwhich file is the real one? nobody knows.\n#codinghumor #programming #coding #developer #devlife",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "your project folder",
+      "sub": "day 1 vs deadline night"
+    },
+    {
+      "type": "code",
+      "title": "day 1",
+      "lines": [
+        "src/",
+        "  app.js",
+        "  styles.css"
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "code",
+      "title": "deadline night",
+      "lines": [
+        "app.js",
+        "app_final.js",
+        "app_final2.js",
+        "app_FINAL_real.js"
+      ],
+      "highlight": 3
+    },
+    {
+      "type": "statement",
+      "big": "this is why git exists",
+      "small": "one file. every version."
+    },
+    {
+      "type": "shirt",
+      "item": "tee",
+      "line": "localhostwear.xyz"
+    }
+  ]
+}

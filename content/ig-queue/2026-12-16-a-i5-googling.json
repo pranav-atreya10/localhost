@@ -1,0 +1,43 @@
+{
+  "id": "i5-googling",
+  "tag": "dev pain",
+  "format": "transformation",
+  "caption": "how you google errors: year 1 vs year 3.\nthe glow up is real.\n#coding #programming #learntocode #developer #codinghumor",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "how you google errors",
+      "sub": "year 1 vs year 3"
+    },
+    {
+      "type": "code",
+      "title": "year 1",
+      "lines": [
+        "my code doesnt work",
+        "why is python broken",
+        "help"
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "code",
+      "title": "year 3",
+      "lines": [
+        "\"TypeError: undefined\"",
+        "react useEffect",
+        "// exact error, in quotes"
+      ],
+      "highlight": 1
+    },
+    {
+      "type": "statement",
+      "big": "paste the exact error",
+      "small": "in quotes. plus the language."
+    },
+    {
+      "type": "shirt",
+      "item": "tee",
+      "line": "localhostwear.xyz"
+    }
+  ]
+}

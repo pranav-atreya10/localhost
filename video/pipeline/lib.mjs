@@ -167,3 +167,14 @@ export const validateTT = (t, postedIds = []) => {
   if (postedIds.includes(t.id)) errs.push(`id "${t.id}" was already posted`);
   return errs;
 };
+
+// ---------- Instagram carousels (4:5, 1080x1350) ----------
+export const IG_QUEUE = path.join(CONTENT, 'ig-queue');
+export const IG_POSTED = path.join(CONTENT, 'ig-posted');
+export const IG_MEDIA = ROOT + '/media/ig';
+export const igSlideName = (file, i) => file.replace(/\.json$/, `-${i}.jpeg`);
+export const openIGSlots = () =>
+  (config.schedule.instagramCarousel || [])
+    .map((t) => slot(t.hourUTC, t.minuteUTC))
+    .filter((d) => !slotTaken(IG_POSTED, d))
+    .sort();

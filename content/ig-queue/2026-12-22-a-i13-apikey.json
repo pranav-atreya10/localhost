@@ -1,0 +1,50 @@
+{
+  "id": "i13-apikey",
+  "tag": "stay safe",
+  "format": "tutorial",
+  "caption": "your api key in frontend javascript is public.\nsend this to whoever shipped a chatbot this weekend.\n#webdev #javascript #ai #cybersecurity #coding",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "your api key is public",
+      "sub": "const KEY = \"sk-...\""
+    },
+    {
+      "type": "statement",
+      "big": "the browser shows everything",
+      "small": "dev tools → sources → your key"
+    },
+    {
+      "type": "flow",
+      "title": "the fix",
+      "nodes": [
+        "your site",
+        "your server (has the key)",
+        "the API"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "rules",
+      "items": [
+        {
+          "text": "keys live on a server",
+          "status": "ok"
+        },
+        {
+          "text": "set spending limits",
+          "status": "ok"
+        },
+        {
+          "text": "keys in frontend code",
+          "status": "bad"
+        }
+      ]
+    },
+    {
+      "type": "shirt",
+      "item": "tee",
+      "line": "localhostwear.xyz"
+    }
+  ]
+}

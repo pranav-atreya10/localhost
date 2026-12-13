@@ -130,3 +130,6 @@ Newest at the bottom.
 - 2026-12-13 15:37 UTC — X post for 2026-12-13 23:00 UTC "build in public: the posting machine wen…" ✅
 - 2026-12-13 15:37 UTC — X post for 2026-12-14 02:30 UTC "me explaining my code to a friend me, ha…" ✅
 - 2026-12-13 15:37 UTC — X post + card for 2026-12-14 11:15 UTC "the padlock in your browser means the co…" ✅
+- 2026-12-13 21:42 UTC — reel **j17-rubberduck** for 2026-12-14 21:30 UTC — Instagram ✅, YouTube ✅
+- 2026-12-13 21:42 UTC — Instagram carousel **i1-commits** (5 slides) for 2026-12-13 23:30 UTC ✅
+- 2026-12-13 21:42 UTC — Instagram carousel **i2-3amsigns** (7 slides) for 2026-12-14 17:30 UTC ✅

@@ -49,5 +49,14 @@
   "captions": {
     "instagram": "Rubber duck debugging is real.\nExplain your code line by line and the bug shows itself.\n#programming #debugging #coding #devlife #codinghumor",
     "youtubeTitle": "Why explaining your code finds the bug #programming"
+  },
+  "scheduledFor": "2026-12-14T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b1f1135bee0e9daae0640a1",
+    "youtube": "6b1f11354e5641fbcce8d67b"
   }
 }

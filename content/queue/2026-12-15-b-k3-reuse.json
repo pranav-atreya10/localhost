@@ -1,0 +1,74 @@
+{
+  "id": "k3-reuse",
+  "seriesBadge": "stay_safe · 2/2",
+  "voiceover": "You use the same password everywhere, and one random site you signed up for years ago gets leaked. Now your email and that password are on a list. Attackers take that list and try the same pair on bigger sites, automatically, thousands of times a minute. It's called credential stuffing, and it works because people reuse passwords. The fix: a different password for every site. A password manager remembers them, so you only remember one. Turn on two factor login for your email first. Send this to the friend whose password is their dog's name.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "One password. Every site.",
+      "sub": "fluffy2019"
+    },
+    {
+      "type": "flow",
+      "at": "Attackers take that list",
+      "title": "credential stuffing",
+      "nodes": [
+        "old site leaks",
+        "email + password list",
+        "tried on other sites",
+        "reused = account taken"
+      ]
+    },
+    {
+      "type": "compare",
+      "at": "The fix",
+      "left": {
+        "label": "same password",
+        "value": "one leak, every account"
+      },
+      "right": {
+        "label": "unique passwords",
+        "value": "one leak, one account"
+      },
+      "verdict": "unique wins",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "list",
+      "at": "A password manager remembers them",
+      "title": "do this today",
+      "items": [
+        {
+          "text": "password manager",
+          "status": "ok"
+        },
+        {
+          "text": "2FA on your email",
+          "status": "ok"
+        },
+        {
+          "text": "same password everywhere",
+          "status": "bad"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "at": "Send this to",
+      "text": "one leak shouldn't open everything",
+      "sub": "unique passwords"
+    }
+  ],
+  "keywords": [
+    "password",
+    "leaked",
+    "list",
+    "credential",
+    "stuffing",
+    "manager"
+  ],
+  "captions": {
+    "instagram": "Why reusing one password is so dangerous.\nOne leak + credential stuffing = every account. Use a password manager.\n#cybersecurity #passwords #infosec #internetsafety #tech",
+    "youtubeTitle": "Why reusing passwords gets you hacked #cybersecurity"
+  }
+}

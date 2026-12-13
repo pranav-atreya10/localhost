@@ -1,0 +1,15 @@
+{
+  "text": "to center anything in css, style the parent:\ndisplay: flex;\njustify-content: center;\nalign-items: center;",
+  "card": {
+    "type": "code",
+    "title": "style.css",
+    "lines": [
+      ".parent {",
+      "  display: flex;",
+      "  justify-content: center;",
+      "  align-items: center;",
+      "}"
+    ],
+    "highlight": 1
+  }
+}

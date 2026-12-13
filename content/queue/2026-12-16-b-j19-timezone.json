@@ -1,0 +1,54 @@
+{
+  "id": "j19-timezone",
+  "seriesBadge": "dev_pain · #19",
+  "voiceover": "Your app works perfectly all day. Then at midnight, everyone's streak resets a day early. The bug only happens for people in other time zones. The server's midnight isn't their midnight. The fix: store every time in UTC, one standard clock, and only convert to the user's local time when you show it on screen. Send this to whoever has ever fixed a bug that only happens at midnight.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "The bug only happens at midnight.",
+      "sub": "streak: 0 🔥"
+    },
+    {
+      "type": "compare",
+      "at": "The server's midnight",
+      "left": {
+        "label": "server",
+        "value": "00:00"
+      },
+      "right": {
+        "label": "user",
+        "value": "19:00 yesterday"
+      },
+      "verdict": "two different midnights",
+      "verdictTone": "bad"
+    },
+    {
+      "type": "flow",
+      "at": "store every time in UTC",
+      "title": "the fix",
+      "nodes": [
+        "save in UTC",
+        "send UTC",
+        "convert on screen"
+      ]
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie",
+      "joke": "there's no\nplace like",
+      "accent": "127.0.0.1"
+    }
+  ],
+  "keywords": [
+    "midnight",
+    "time",
+    "zones",
+    "UTC",
+    "local"
+  ],
+  "captions": {
+    "instagram": "Time zone bugs only show up at midnight.\nStore times in UTC, convert to local time only when you display them.\n#programming #webdev #coding #devlife #codinghumor",
+    "youtubeTitle": "Why your app breaks at midnight (time zones) #coding"
+  }
+}

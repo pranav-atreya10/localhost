@@ -1,0 +1,16 @@
+{
+  "text": "the padlock in your browser means the connection is encrypted.\nit does not mean the site is honest.\nfake login pages get padlocks too. read the domain before you type a password.",
+  "card": {
+    "type": "compare",
+    "left": {
+      "label": "padlock means",
+      "value": "encrypted"
+    },
+    "right": {
+      "label": "not",
+      "value": "trustworthy"
+    },
+    "verdict": "read the domain",
+    "verdictTone": "ok"
+  }
+}

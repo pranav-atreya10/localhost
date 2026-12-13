@@ -1,0 +1,53 @@
+{
+  "id": "j17-rubberduck",
+  "seriesBadge": "dev_pain · #17",
+  "voiceover": "You've stared at the same bug for an hour, so you finally ask a friend for help. You start explaining your code, line by line, and halfway through you stop. You found it yourself. That's rubber duck debugging. Explaining forces you to say what the code actually does, not what you think it does. You don't even need a person. A rubber duck works. Send this to whoever solves every bug the second they ask for help.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "One hour. Same bug.",
+      "sub": "// why"
+    },
+    {
+      "type": "flow",
+      "at": "You start explaining your code",
+      "title": "what happens",
+      "nodes": [
+        "you explain line 1",
+        "line 2",
+        "line 3...",
+        "wait. found it."
+      ]
+    },
+    {
+      "type": "compare",
+      "at": "Explaining forces you",
+      "left": {
+        "label": "what you think it does",
+        "value": "adds 1"
+      },
+      "right": {
+        "label": "what it does",
+        "value": "adds \"1\""
+      },
+      "verdict": "saying it out loud shows the gap",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "hoodie"
+    }
+  ],
+  "keywords": [
+    "bug",
+    "explaining",
+    "rubber",
+    "duck",
+    "debugging"
+  ],
+  "captions": {
+    "instagram": "Rubber duck debugging is real.\nExplain your code line by line and the bug shows itself.\n#programming #debugging #coding #devlife #codinghumor",
+    "youtubeTitle": "Why explaining your code finds the bug #programming"
+  }
+}

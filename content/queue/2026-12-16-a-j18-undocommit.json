@@ -1,0 +1,54 @@
+{
+  "id": "j18-undocommit",
+  "seriesBadge": "dev_pain · #18",
+  "voiceover": "You just committed, and instantly realized you forgot a file. Or the message says asdf. Don't panic and delete the folder. If you haven't pushed yet, run git reset soft head tilde one. It undoes the last commit, but keeps every change staged, ready to commit again properly. Nothing is lost. Already pushed? Make a new commit that fixes it instead. Send this to whoever has a commit called asdf.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "You committed too early.",
+      "sub": "git commit -m \"asdf\""
+    },
+    {
+      "type": "code",
+      "at": "If you haven't pushed yet",
+      "title": "terminal",
+      "lines": [
+        "$ git reset --soft HEAD~1",
+        "// commit gone",
+        "✓ changes still staged",
+        "$ git commit -m \"real message\""
+      ],
+      "highlight": 2
+    },
+    {
+      "type": "compare",
+      "at": "Already pushed",
+      "left": {
+        "label": "not pushed",
+        "value": "reset --soft"
+      },
+      "right": {
+        "label": "already pushed",
+        "value": "new fix commit"
+      },
+      "verdict": "don't rewrite shared history",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "committed",
+    "reset",
+    "soft",
+    "staged",
+    "pushed"
+  ],
+  "captions": {
+    "instagram": "Undo your last git commit without losing work.\ngit reset --soft HEAD~1 (only if you haven't pushed).\n#git #github #programming #coding #learntocode",
+    "youtubeTitle": "Undo your last git commit (keep your changes) #git"
+  }
+}

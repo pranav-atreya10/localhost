@@ -1,0 +1,12 @@
+{
+  "text": "undo your last commit but keep the changes:\ngit reset --soft HEAD~1\nonly if you haven't pushed. if you already pushed, make a new commit that fixes it.",
+  "card": {
+    "type": "code",
+    "title": "terminal",
+    "lines": [
+      "$ git reset --soft HEAD~1",
+      "✓ changes kept"
+    ],
+    "highlight": 1
+  }
+}

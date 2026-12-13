@@ -1,0 +1,12 @@
+{
+  "text": "reusing one password is how one small leak becomes every account.\nattackers try leaked email + password pairs on other sites automatically. it's called credential stuffing.\nunique passwords + a password manager stop it.",
+  "card": {
+    "type": "flow",
+    "title": "credential stuffing",
+    "nodes": [
+      "old site leaks",
+      "list of logins",
+      "tried everywhere"
+    ]
+  }
+}

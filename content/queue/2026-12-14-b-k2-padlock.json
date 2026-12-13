@@ -1,0 +1,65 @@
+{
+  "id": "k2-padlock",
+  "seriesBadge": "stay_safe · 1/1",
+  "voiceover": "You see the little padlock in the address bar, so the site must be safe, right? Not exactly. The padlock means HTTPS: your connection to that site is encrypted, so nobody on the wifi can read what you send. It says nothing about who runs the site. A fake login page can have a padlock too. Getting a certificate is free and takes minutes. So before you type a password, read the domain itself, letter by letter. The padlock protects the trip. You still have to check where you're going. Send this to someone who trusts every padlock.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "The padlock doesn't mean safe.",
+      "sub": "🔒 https://"
+    },
+    {
+      "type": "compare",
+      "at": "The padlock means HTTPS",
+      "left": {
+        "label": "padlock means",
+        "value": "connection is encrypted"
+      },
+      "right": {
+        "label": "padlock doesn't mean",
+        "value": "site is honest"
+      },
+      "verdict": "two different things",
+      "verdictTone": "bad"
+    },
+    {
+      "type": "statement",
+      "at": "A fake login page",
+      "big": "fake sites get padlocks too",
+      "small": "certificates are free"
+    },
+    {
+      "type": "list",
+      "at": "before you type a password",
+      "title": "before you log in",
+      "items": [
+        {
+          "text": "read the domain, letter by letter",
+          "status": "ok"
+        },
+        {
+          "text": "trust the padlock alone",
+          "status": "bad"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "at": "The padlock protects the trip",
+      "text": "check where you're going",
+      "sub": "not just how you get there"
+    }
+  ],
+  "keywords": [
+    "padlock",
+    "HTTPS",
+    "encrypted",
+    "fake",
+    "domain",
+    "password"
+  ],
+  "captions": {
+    "instagram": "The padlock doesn't mean a site is safe.\nIt means the connection is encrypted. Always read the domain before you log in.\n#cybersecurity #https #phishing #internetsafety #tech",
+    "youtubeTitle": "The padlock does NOT mean a site is safe #cybersecurity"
+  }
+}

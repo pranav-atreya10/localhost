@@ -1,0 +1,66 @@
+{
+  "id": "j16-centerdiv",
+  "seriesBadge": "dev_pain · #16",
+  "voiceover": "You have been trying to center one box for forty minutes. Margin auto. Text align center. Nothing moves. Here's the trick: center it from the parent, not the box. Give the parent display flex, then justify content center and align items center. Horizontal and vertical, done. Or use display grid with place items center. Send this to whoever just googled how to center a div again.",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Forty minutes. One box.",
+      "sub": "margin: auto; /* please */"
+    },
+    {
+      "type": "statement",
+      "at": "center it from the parent",
+      "big": "style the parent, not the box",
+      "chips": [
+        "parent",
+        "child"
+      ]
+    },
+    {
+      "type": "code",
+      "at": "Give the parent display flex",
+      "title": "style.css",
+      "lines": [
+        ".parent {",
+        "  display: flex;",
+        "  justify-content: center;",
+        "  align-items: center;",
+        "}",
+        "✓ centered both ways"
+      ],
+      "highlight": 5
+    },
+    {
+      "type": "compare",
+      "at": "Or use display grid",
+      "left": {
+        "label": "flexbox",
+        "value": "3 lines"
+      },
+      "right": {
+        "label": "grid",
+        "value": "place-items: center"
+      },
+      "verdict": "both work",
+      "verdictTone": "ok"
+    },
+    {
+      "type": "shirt",
+      "at": "Send this to",
+      "item": "tee"
+    }
+  ],
+  "keywords": [
+    "center",
+    "parent",
+    "flex",
+    "justify",
+    "align",
+    "grid"
+  ],
+  "captions": {
+    "instagram": "How to center a div (for real this time).\nStyle the parent: display flex + justify-content + align-items. Or grid + place-items.\n#css #webdev #frontend #coding #learntocode",
+    "youtubeTitle": "How to center a div in CSS (the parent trick) #css"
+  }
+}

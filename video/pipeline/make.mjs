@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
+import {carryPendingVideos} from './carry.mjs';
 import {ROOT, VIDEO_DIR, QUEUE, POSTED, OUT, SITE, config, listJson, readJson, writeJson, validateReel, openReelSlots, nextReelFor} from './lib.mjs';
 
 const args = process.argv.slice(2);
@@ -33,7 +34,8 @@ if (fileArg || DRY) {
 }
 if (!jobs.length) {
   console.log('Nothing to make (slots already taken or queue empty).');
-  setOutput('ready', 'false');
+  const carried = fileArg ? 0 : await carryPendingVideos();
+  setOutput('ready', carried ? 'true' : 'false');
   process.exit(0);
 }
 
@@ -185,4 +187,5 @@ console.log(`Made ${script.id} (${duration.toFixed(1)}s) for ${dueAt || 'test'}`
 
 for (const j of jobs) await makeReel(j.scriptPath, j.dueAt);
 writeJson(path.join(OUT, 'plan.json'), plan);
+if (!fileArg && !DRY) await carryPendingVideos();
 setOutput('ready', 'true');

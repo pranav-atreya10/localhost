@@ -61,5 +61,14 @@
   "captions": {
     "instagram": "The padlock doesn't mean a site is safe.\nIt means the connection is encrypted. Always read the domain before you log in.\n#cybersecurity #https #phishing #internetsafety #tech",
     "youtubeTitle": "The padlock does NOT mean a site is safe #cybersecurity"
+  },
+  "scheduledFor": "2026-12-14T01:00:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b1ebba974fb1334095e53c8",
+    "youtube": "6b1ebba9cc218f1d97b2e4a4"
   }
 }

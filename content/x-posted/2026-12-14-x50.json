@@ -12,5 +12,7 @@
     },
     "verdict": "read the domain",
     "verdictTone": "ok"
-  }
+  },
+  "scheduledFor": "2026-12-14T11:15:00.000Z",
+  "bufferId": "6b1ebbaa4e5641fbcccef09a"
 }

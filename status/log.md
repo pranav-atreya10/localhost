@@ -125,3 +125,8 @@ Newest at the bottom.
 - 2026-12-13 04:00 UTC — ❌ run failed (see the GitHub email / Actions tab for details)
 - 2026-12-13 05:50 UTC — ❌ X queue is empty
 - 2026-12-13 05:50 UTC — ❌ run failed (see the GitHub email / Actions tab for details)
+- 2026-12-13 15:37 UTC — reel **j16-centerdiv** for 2026-12-13 21:30 UTC — Instagram ✅, YouTube ✅
+- 2026-12-13 15:37 UTC — reel **k2-padlock** for 2026-12-14 01:00 UTC — Instagram ✅, YouTube ✅
+- 2026-12-13 15:37 UTC — X post for 2026-12-13 23:00 UTC "build in public: the posting machine wen…" ✅
+- 2026-12-13 15:37 UTC — X post for 2026-12-14 02:30 UTC "me explaining my code to a friend me, ha…" ✅
+- 2026-12-13 15:37 UTC — X post + card for 2026-12-14 11:15 UTC "the padlock in your browser means the co…" ✅

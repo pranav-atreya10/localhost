@@ -62,5 +62,14 @@
   "captions": {
     "instagram": "How to center a div (for real this time).\nStyle the parent: display flex + justify-content + align-items. Or grid + place-items.\n#css #webdev #frontend #coding #learntocode",
     "youtubeTitle": "How to center a div in CSS (the parent trick) #css"
+  },
+  "scheduledFor": "2026-12-13T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b1ebba84e5641fbcccef095",
+    "youtube": "6b1ebba82efac0defc26228a"
   }
 }

@@ -70,5 +70,13 @@
   "captions": {
     "instagram": "Why reusing one password is so dangerous.\nOne leak + credential stuffing = every account. Use a password manager.\n#cybersecurity #passwords #infosec #internetsafety #tech",
     "youtubeTitle": "Why reusing passwords gets you hacked #cybersecurity"
+  },
+  "scheduledFor": "2026-12-15T01:00:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ❌"
+  ],
+  "bufferIds": {
+    "instagram": "6b1f62b04e5641fbccff7267"
   }
 }

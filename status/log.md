@@ -134,3 +134,8 @@ Newest at the bottom.
 - 2026-12-13 21:42 UTC — Instagram carousel **i1-commits** (5 slides) for 2026-12-13 23:30 UTC ✅
 - 2026-12-13 21:42 UTC — Instagram carousel **i2-3amsigns** (7 slides) for 2026-12-14 17:30 UTC ✅
 - 2026-12-13 22:00 UTC — reel **j26-commits** for 2026-12-14 17:30 UTC — Instagram ✅, YouTube ✅
+- 2026-12-14 03:29 UTC — reel **k3-reuse** for 2026-12-15 01:00 UTC — Instagram ✅, YouTube ❌
+- 2026-12-14 03:29 UTC — X post for 2026-12-14 23:00 UTC "what's the longest you've ever spent try…" ✅
+- 2026-12-14 03:29 UTC — X post for 2026-12-15 02:30 UTC "margin: 0 auto; margin: auto; margin: au…" ✅
+- 2026-12-14 03:29 UTC — ❌ YouTube: You have already scheduled the maximum number of posts YouTube allows in a day (2). Please consider scheduling this post for another day.
+- 2026-12-14 03:29 UTC — ❌ run failed (see the GitHub email / Actions tab for details)

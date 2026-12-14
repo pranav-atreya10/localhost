@@ -1,4 +1,4 @@
-# Performance (auto-updated 2026-12-13 22:00 UTC)
+# Performance (auto-updated 2026-12-14 05:27 UTC)
 
 Score = 70% engagement rate + 30% views, ranked against each other (100 = best). Posts are scored after 48h live; on Saturdays (review day) the newest ones count after 24h (marked *).
 Engagement = likes + 2×comments + 3×shares + 3×saves + 4×follows. Small numbers early on = noisy, treat as hints.
@@ -19,7 +19,7 @@ Engagement = likes + 2×comments + 3×shares + 3×saves + 4×follows. Small numb
 | 43 | d3-hallucinations | how_ai_codes · 3/3 | The package AI swore was real. | 105 | 1 | 0 | 0 | 0 | 0 | 1.0% |
 | 24 | j14-offbyone | dev_pain · #14 | Breaks on the last item. | 120 | 0 | 0 | 0 | 0 | 0 | 0.0% |
 | 20 | c2-ram | inside_your_computer · 2/3 | Fifty tabs. Then everything froze. | 138 | 0 | 0 | 0 | 0 | 0 | 0.0% |
-| 16 | j5-localhost | dev_pain · #5 | Your site works. Only for you. | 118 | 0 | 0 | 0 | 0 | 0 | 0.0% |
+| 16 | j5-localhost | dev_pain · #5 | Your site works. Only for you. | 119 | 0 | 0 | 0 | 0 | 0 | 0.0% |
 
 ## X posts
 

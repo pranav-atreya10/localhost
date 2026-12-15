@@ -53,5 +53,14 @@
   "captions": {
     "instagram": "Coding at 3am? Do this before you push.\nCommit, sleep, review with fresh eyes.\n#coding #programming #codinghumor #developer #devlife",
     "youtubeTitle": "Coding at 3am? Do this first #coding"
+  },
+  "scheduledFor": "2026-12-15T17:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b210c0fafd874d9d05b4ec2",
+    "youtube": "6b210c0fe8a49a7f8b88b3f6"
   }
 }

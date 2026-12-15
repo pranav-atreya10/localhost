@@ -50,5 +50,13 @@
   "captions": {
     "instagram": "Undo your last git commit without losing work.\ngit reset --soft HEAD~1 (only if you haven't pushed).\n#git #github #programming #coding #learntocode",
     "youtubeTitle": "Undo your last git commit (keep your changes) #git"
+  },
+  "scheduledFor": "2026-12-15T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ❌"
+  ],
+  "bufferIds": {
+    "instagram": "6b210c10d3d7766111933890"
   }
 }

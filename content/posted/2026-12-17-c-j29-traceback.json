@@ -41,5 +41,14 @@
   "captions": {
     "instagram": "How to read a Python error in 5 seconds.\nBottom line = what broke. Just above = where.\n#python #programming #coding #learntocode #debugging",
     "youtubeTitle": "Read Python errors bottom up #python"
+  },
+  "scheduledFor": "2026-12-17T17:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b22fa938a10d733170a459e",
+    "youtube": "6b22fa9304abdfeebe9510a3"
   }
 }

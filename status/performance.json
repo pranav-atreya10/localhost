@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:17:45.698Z",
+  "updatedAt": "2026-12-16T20:54:45.473Z",
   "reels": [
     {
       "id": "b2-salting",
@@ -7,7 +7,7 @@
       "hook": "Same password. Different hash.",
       "sceneTypes": "hook > compare > code > code > statement > list > end",
       "sentAt": "2026-11-19T01:01:06.904Z",
-      "hoursLive": 654,
+      "hoursLive": 668,
       "views": 275,
       "likes": 10,
       "comments": 0,
@@ -44,7 +44,7 @@
       "hook": "That site doesn't know your password.",
       "sceneTypes": "hook > code > compare > code > list > statement > end",
       "sentAt": "2026-11-18T04:19:16.523Z",
-      "hoursLive": 675,
+      "hoursLive": 689,
       "views": 155,
       "likes": 4,
       "comments": 0,
@@ -73,7 +73,7 @@
       "engagement": 4,
       "engagementRate": 0.025806451612903226,
       "early": false,
-      "score": 79
+      "score": 80
     },
     {
       "id": "a3-requests",
@@ -81,7 +81,7 @@
       "hook": "One page. Dozens of requests.",
       "sceneTypes": "hook > list > code > code > statement > flow > end",
       "sentAt": "2026-11-20T21:30:26.663Z",
-      "hoursLive": 610,
+      "hoursLive": 623,
       "views": 127,
       "likes": 2,
       "comments": 0,
@@ -110,7 +110,7 @@
       "engagement": 5,
       "engagementRate": 0.03937007874015748,
       "early": false,
-      "score": 73
+      "score": 75
     },
     {
       "id": "k2-padlock",
@@ -118,8 +118,8 @@
       "hook": "The padlock doesn't mean safe.",
       "sceneTypes": "hook > compare > statement > list > end",
       "sentAt": "2026-12-14T01:00:54.085Z",
-      "hoursLive": 54,
-      "views": 147,
+      "hoursLive": 68,
+      "views": 151,
       "likes": 0,
       "comments": 0,
       "shares": 0,
@@ -130,7 +130,7 @@
           "reactions": 0,
           "comments": 0,
           "engagementRate": 0,
-          "views": 0
+          "views": 4
         },
         "instagram": {
           "reactions": 0,
@@ -145,9 +145,9 @@
         }
       },
       "engagement": 3,
-      "engagementRate": 0.02040816326530612,
+      "engagementRate": 0.019867549668874173,
       "early": false,
-      "score": 66
+      "score": 69
     },
     {
       "id": "d2-context",
@@ -155,7 +155,7 @@
       "hook": "AI doesn't remember your project.",
       "sceneTypes": "hook > statement > list > list > end",
       "sentAt": "2026-11-22T01:00:13.829Z",
-      "hoursLive": 582,
+      "hoursLive": 596,
       "views": 105,
       "likes": 2,
       "comments": 0,
@@ -184,7 +184,7 @@
       "engagement": 5,
       "engagementRate": 0.047619047619047616,
       "early": false,
-      "score": 65
+      "score": 67
     },
     {
       "id": "a2-handshake",
@@ -192,7 +192,7 @@
       "hook": "Your browser shakes hands first.",
       "sceneTypes": "hook > pair > statement > pair > list > end",
       "sentAt": "2026-11-19T21:30:23.717Z",
-      "hoursLive": 634,
+      "hoursLive": 647,
       "views": 117,
       "likes": 3,
       "comments": 0,
@@ -221,7 +221,7 @@
       "engagement": 3,
       "engagementRate": 0.02564102564102564,
       "early": false,
-      "score": 54
+      "score": 57
     },
     {
       "id": "j4-pushtomain",
@@ -229,7 +229,7 @@
       "hook": "You pushed straight to main.",
       "sceneTypes": "hook > code > flow > shirt",
       "sentAt": "2026-11-24T01:00:09.319Z",
-      "hoursLive": 534,
+      "hoursLive": 548,
       "views": 158,
       "likes": 1,
       "comments": 0,
@@ -258,7 +258,7 @@
       "engagement": 1,
       "engagementRate": 0.006329113924050633,
       "early": false,
-      "score": 51
+      "score": 54
     },
     {
       "id": "j15-ctrlc",
@@ -266,7 +266,7 @@
       "hook": "Your terminal won't stop.",
       "sceneTypes": "hook > code > compare > shirt",
       "sentAt": "2026-12-04T01:01:01.705Z",
-      "hoursLive": 294,
+      "hoursLive": 308,
       "views": 173,
       "likes": 1,
       "comments": 0,
@@ -295,7 +295,7 @@
       "engagement": 1,
       "engagementRate": 0.005780346820809248,
       "early": false,
-      "score": 48
+      "score": 51
     },
     {
       "id": "j8-commitfix",
@@ -303,7 +303,7 @@
       "hook": "Commit message: fix. Again.",
       "sceneTypes": "hook > compare > shirt",
       "sentAt": "2026-11-30T21:30:27.651Z",
-      "hoursLive": 370,
+      "hoursLive": 383,
       "views": 128,
       "likes": 1,
       "comments": 0,
@@ -332,7 +332,7 @@
       "engagement": 1,
       "engagementRate": 0.0078125,
       "early": false,
-      "score": 45
+      "score": 49
     },
     {
       "id": "d3-hallucinations",
@@ -340,7 +340,7 @@
       "hook": "The package AI swore was real.",
       "sceneTypes": "hook > code > statement > list > end",
       "sentAt": "2026-11-23T01:00:39.804Z",
-      "hoursLive": 558,
+      "hoursLive": 572,
       "views": 105,
       "likes": 1,
       "comments": 0,
@@ -363,7 +363,7 @@
       "engagement": 1,
       "engagementRate": 0.009523809523809525,
       "early": false,
-      "score": 42
+      "score": 46
     },
     {
       "id": "d1-tokens",
@@ -371,7 +371,7 @@
       "hook": "AI doesn't look up your code.",
       "sceneTypes": "hook > code > flow > statement > list > statement > end",
       "sentAt": "2026-11-21T01:00:25.963Z",
-      "hoursLive": 606,
+      "hoursLive": 620,
       "views": 118,
       "likes": 1,
       "comments": 0,
@@ -400,7 +400,7 @@
       "engagement": 1,
       "engagementRate": 0.00847457627118644,
       "early": false,
-      "score": 41
+      "score": 45
     },
     {
       "id": "j16-centerdiv",
@@ -408,7 +408,7 @@
       "hook": "Forty minutes. One box.",
       "sceneTypes": "hook > statement > code > compare > shirt",
       "sentAt": "2026-12-13T19:59:11.097Z",
-      "hoursLive": 58,
+      "hoursLive": 71,
       "views": 130,
       "likes": 0,
       "comments": 0,
@@ -445,7 +445,7 @@
       "hook": "Breaks on the last item.",
       "sceneTypes": "hook > compare > code > shirt",
       "sentAt": "2026-12-03T21:30:23.142Z",
-      "hoursLive": 298,
+      "hoursLive": 311,
       "views": 120,
       "likes": 0,
       "comments": 0,
@@ -482,7 +482,7 @@
       "hook": "Fifty tabs. Then everything froze.",
       "sceneTypes": "hook > compare > statement > list > list > end",
       "sentAt": "2026-11-22T21:30:14.791Z",
-      "hoursLive": 562,
+      "hoursLive": 575,
       "views": 138,
       "likes": 0,
       "comments": 0,
@@ -511,6 +511,37 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
+      "score": 20
+    },
+    {
+      "id": "j26-commits",
+      "series": "dev_pain · #26",
+      "hook": "Your commit messages.",
+      "sceneTypes": "hook > code > compare > shirt",
+      "sentAt": "2026-12-14T17:33:26.481Z",
+      "hoursLive": 51,
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "follows": 0,
+      "byPlatform": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 25,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 1.35,
+          "averageTimeWatched": 3.25,
+          "reach": 20
+        }
+      },
+      "engagement": 0,
+      "engagementRate": 0,
+      "early": false,
       "score": 19
     },
     {
@@ -519,7 +550,7 @@
       "hook": "Your site works. Only for you.",
       "sceneTypes": "hook > compare > statement > shirt",
       "sentAt": "2026-11-26T01:00:28.633Z",
-      "hoursLive": 486,
+      "hoursLive": 500,
       "views": 119,
       "likes": 0,
       "comments": 0,
@@ -548,14 +579,14 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 14
+      "score": 15
     }
   ],
   "x": [
     {
       "text": "me: closes the terminal\nthe server on port 3000: still here",
       "sentAt": "2026-12-02T02:30:22.818Z",
-      "hoursLive": 341,
+      "hoursLive": 354,
       "views": 3,
       "likes": 0,
       "replies": 1,
@@ -569,7 +600,7 @@
     {
       "text": "build in public update: wrote a pipeline that turns a script into a finished reel and schedules it, no clicks.\n\nRemotion for video, a GitHub Action runs it daily.\n\nwhat should the next coding series explain?",
       "sentAt": "2026-11-19T23:00:48.899Z",
-      "hoursLive": 632,
+      "hoursLive": 646,
       "views": 3,
       "likes": 1,
       "replies": 0,
@@ -583,7 +614,7 @@
     {
       "text": "hot take: a README is part of the project, not the thing you write the night before the deadline",
       "sentAt": "2026-12-03T23:01:14.788Z",
-      "hoursLive": 296,
+      "hoursLive": 310,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -592,12 +623,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 91
+      "score": 92
     },
     {
       "text": "already committed node_modules? adding it to .gitignore won't remove it. git only ignores files it isn't tracking yet.\n\ngit rm -r --cached node_modules\n\nthat stops tracking it but keeps it on your disk. then commit.",
       "sentAt": "2026-12-03T11:15:07.034Z",
-      "hoursLive": 308,
+      "hoursLive": 322,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -606,12 +637,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 89
+      "score": 90
     },
     {
       "text": "naming the variable: 20 minutes\nwriting the function: 2 minutes",
       "sentAt": "2026-12-03T02:30:18.077Z",
-      "hoursLive": 317,
+      "hoursLive": 330,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -620,12 +651,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 87
+      "score": 88
     },
     {
       "text": "what's the one keyboard shortcut you'd never code without?",
       "sentAt": "2026-12-02T23:01:03.765Z",
-      "hoursLive": 320,
+      "hoursLive": 334,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -634,12 +665,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 85
+      "score": 86
     },
     {
       "text": "build in public: switched the reels from pure lessons to coding jokes that end on the shirt.\n\neach joke still hides one real tip, so it's worth saving. the scoreboard decides if the format stays.",
       "sentAt": "2026-12-02T11:15:07.196Z",
-      "hoursLive": 332,
+      "hoursLive": 346,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -653,7 +684,7 @@
     {
       "text": "a merge conflict isn't git breaking. it's git asking you to choose.\n\nbetween <<<<<<< and ======= is your version. between ======= and >>>>>>> is the incoming one.\n\nkeep what's right, delete the markers, commit.",
       "sentAt": "2026-12-01T23:01:37.383Z",
-      "hoursLive": 344,
+      "hoursLive": 358,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -667,7 +698,7 @@
     {
       "text": "every side project starts as \"just a weekend thing\"\n\nmonth 4:",
       "sentAt": "2026-12-01T11:15:10.465Z",
-      "hoursLive": 356,
+      "hoursLive": 370,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -681,7 +712,7 @@
     {
       "text": "what was the first programming language you learned, and would you pick it again?",
       "sentAt": "2026-12-01T02:30:16.326Z",
-      "hoursLive": 365,
+      "hoursLive": 378,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -695,7 +726,7 @@
     {
       "text": "why \"café\" sometimes shows up as \"cafÃ©\":\n\nUTF-8 saves é as two bytes, C3 A9. open the file as Latin-1 and each byte becomes its own character: Ã and ©.\n\nnothing's corrupted. it's just read with the wrong encoding. fix: UTF-8 everywhere.",
       "sentAt": "2026-11-30T11:15:18.013Z",
-      "hoursLive": 380,
+      "hoursLive": 394,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -709,7 +740,7 @@
     {
       "text": "my commit history at 1am",
       "sentAt": "2026-11-30T02:30:24.674Z",
-      "hoursLive": 389,
+      "hoursLive": 402,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -723,7 +754,7 @@
     {
       "text": "the bug: exists\nme: adds a console.log\nthe bug: disappears\nme: leaves the console.log in forever",
       "sentAt": "2026-11-29T23:00:09.348Z",
-      "hoursLive": 392,
+      "hoursLive": 406,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -737,7 +768,7 @@
     {
       "text": "build in public: the content machine reads its own stats every week (views, saves, shares, follows) and leans the next scripts toward what worked.\n\nnobody reviews scripts before they post, so every fact gets double-checked first.",
       "sentAt": "2026-11-29T11:15:10.904Z",
-      "hoursLive": 404,
+      "hoursLive": 418,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -749,10 +780,10 @@
       "score": 69
     },
     {
-      "text": "build in public: the posting machine went quiet for a week. the reason was embarrassing: it ran out of posts to post. refilled the queue today.",
-      "sentAt": "2026-12-13T23:00:22.460Z",
-      "hoursLive": 56,
-      "views": 2,
+      "text": "\"this'll take 10 minutes\"",
+      "sentAt": "2026-11-29T02:30:06.536Z",
+      "hoursLive": 426,
+      "views": 0,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -763,10 +794,10 @@
       "score": 67
     },
     {
-      "text": "\"this'll take 10 minutes\"",
-      "sentAt": "2026-11-29T02:30:06.536Z",
-      "hoursLive": 413,
-      "views": 0,
+      "text": "build in public: the posting machine went quiet for a week. the reason was embarrassing: it ran out of posts to post. refilled the queue today.",
+      "sentAt": "2026-12-13T23:00:22.460Z",
+      "hoursLive": 70,
+      "views": 2,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -779,7 +810,7 @@
     {
       "text": "what's one thing about computers you've always wondered how it actually works?",
       "sentAt": "2026-11-28T23:00:58.414Z",
-      "hoursLive": 416,
+      "hoursLive": 430,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -788,12 +819,26 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 64
+      "score": 65
+    },
+    {
+      "text": "build in public: every reel starts as one json file: voiceover, scenes, captions.\n\na github action voices it, renders it, and schedules it. AI writes the scripts. I build the machine.",
+      "sentAt": "2026-11-28T11:15:08.073Z",
+      "hoursLive": 442,
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "follows": 0,
+      "engagement": 0,
+      "engagementRate": 0,
+      "early": false,
+      "score": 63
     },
     {
       "text": "a git branch isn't a copy of your project.\n\nit's a tiny file holding one commit hash. that's why creating one is instant.\n\nso make a branch for every experiment. they're basically free.",
       "sentAt": "2026-11-26T02:30:19.725Z",
-      "hoursLive": 485,
+      "hoursLive": 498,
       "views": 1,
       "likes": 0,
       "replies": 0,
@@ -802,26 +847,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 62
-    },
-    {
-      "text": "build in public: every reel starts as one json file: voiceover, scenes, captions.\n\na github action voices it, renders it, and schedules it. AI writes the scripts. I build the machine.",
-      "sentAt": "2026-11-28T11:15:08.073Z",
-      "hoursLive": 428,
-      "views": 0,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "follows": 0,
-      "engagement": 0,
-      "engagementRate": 0,
-      "early": false,
-      "score": 62
+      "score": 61
     },
     {
       "text": "your authenticator code isn't sent to you. your phone makes it.\n\nat setup, the QR code shares a secret key. every 30 seconds, your phone and the server mix that secret with the time and get the same 6 digits.\n\nworks offline.",
       "sentAt": "2026-11-28T02:30:14.140Z",
-      "hoursLive": 437,
+      "hoursLive": 450,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -830,12 +861,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 60
+      "score": 61
     },
     {
       "text": "googling an error and finding one forum post from 2011 with the same problem and zero replies",
       "sentAt": "2026-11-27T23:00:56.965Z",
-      "hoursLive": 440,
+      "hoursLive": 454,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -844,12 +875,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 58
+      "score": 59
     },
     {
       "text": "hot take: if AI wrote it and you can't explain it, it's not ready to ship",
       "sentAt": "2026-11-27T11:15:19.187Z",
-      "hoursLive": 452,
+      "hoursLive": 466,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -858,12 +889,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 56
+      "score": 57
     },
     {
       "text": "build in public: the reel machine had 3 failed runs in its first week. each time, a later run picked the posts back up.\n\nlesson: always schedule a backup run.",
       "sentAt": "2026-11-27T02:30:12.293Z",
-      "hoursLive": 461,
+      "hoursLive": 474,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -872,12 +903,26 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 54
+      "score": 55
+    },
+    {
+      "text": "the padlock in your browser means the connection is encrypted.\nit does not mean the site is honest.\nfake login pages get padlocks too. read the domain before you type a password.",
+      "sentAt": "2026-12-14T11:15:18.537Z",
+      "hoursLive": 58,
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "follows": 0,
+      "engagement": 0,
+      "engagementRate": 0,
+      "early": false,
+      "score": 53
     },
     {
       "text": "me explaining my code to a friend\nme, halfway through: oh. never mind. found it.",
       "sentAt": "2026-12-14T02:30:25.984Z",
-      "hoursLive": 53,
+      "hoursLive": 66,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -886,12 +931,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 52
+      "score": 51
     },
     {
       "text": "my favorite error message is the one that just says \"something went wrong\"\n\nthanks. very helpful.",
       "sentAt": "2026-11-26T23:01:12.355Z",
-      "hoursLive": 464,
+      "hoursLive": 478,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -900,12 +945,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 48
+      "score": 47
     },
     {
       "text": "the stages of debugging",
       "sentAt": "2026-11-26T11:15:09.883Z",
-      "hoursLive": 476,
+      "hoursLive": 490,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -914,12 +959,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 46
+      "score": 45
     },
     {
       "text": "what's the worst bug you've spent hours on that turned out to be one character?",
       "sentAt": "2026-11-25T23:01:26.977Z",
-      "hoursLive": 488,
+      "hoursLive": 502,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -928,12 +973,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 43
+      "score": 42
     },
     {
       "text": "me: I'll just fix one small bug\n\nalso me, 4 hours later: rewriting the entire backend",
       "sentAt": "2026-11-25T11:15:19.421Z",
-      "hoursLive": 500,
+      "hoursLive": 514,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -942,12 +987,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 41
+      "score": 40
     },
     {
       "text": "build in public: every post gets scored now. saves and shares count more than likes.\n\nof the reels scored so far, the most-saved one is about password salting.\n\nso this week leans into security: a series on logging in without passwords and one on keeping secrets out of your code.",
       "sentAt": "2026-11-25T02:30:06.710Z",
-      "hoursLive": 509,
+      "hoursLive": 522,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -956,12 +1001,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 39
+      "score": 38
     },
     {
       "text": "before you install a package AI suggested, check it actually exists and people use it.\n\nAI sometimes invents package names. attackers can register those names for real.",
       "sentAt": "2026-11-24T23:01:23.273Z",
-      "hoursLive": 512,
+      "hoursLive": 526,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -975,7 +1020,7 @@
     {
       "text": "\"it works on my machine\"\n\n— every dev, right before it doesn't work on anyone else's machine",
       "sentAt": "2026-11-19T11:15:07.988Z",
-      "hoursLive": 644,
+      "hoursLive": 658,
       "views": 1,
       "likes": 0,
       "replies": 0,
@@ -989,7 +1034,7 @@
     {
       "text": "hot take: the best way to learn to code is to build something slightly too hard for you",
       "sentAt": "2026-11-24T11:15:16.498Z",
-      "hoursLive": 524,
+      "hoursLive": 538,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1003,7 +1048,7 @@
     {
       "text": "a good website doesn't know your password.\n\nit stores a hash: a one-way scramble of it. when you log in, it scrambles what you typed and checks if they match.\n\nif a site can email you your actual password, that's a red flag.",
       "sentAt": "2026-11-19T02:30:11.051Z",
-      "hoursLive": 653,
+      "hoursLive": 666,
       "views": 1,
       "likes": 0,
       "replies": 0,
@@ -1017,7 +1062,7 @@
     {
       "text": "why AI forgets the rule you told it an hour ago: the context window.\n\nit can only read so much at once. long chats get old parts cut or summarized.\n\nfix: new chat per feature, restate the important rules.",
       "sentAt": "2026-11-24T02:30:06.248Z",
-      "hoursLive": 533,
+      "hoursLive": 546,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1031,7 +1076,7 @@
     {
       "text": "\"I'll refactor it later\"\n\nlater:",
       "sentAt": "2026-11-23T11:15:07.504Z",
-      "hoursLive": 548,
+      "hoursLive": 562,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1045,7 +1090,7 @@
     {
       "text": "15, building a clothing brand for people who code.\n\nthe twist: AI writes, voices, edits, and posts every video. I just build the machine.\n\nweek 1. 0 followers. let's see where this goes.",
       "sentAt": "2026-11-18T04:19:30.428Z",
-      "hoursLive": 675,
+      "hoursLive": 689,
       "views": 1,
       "likes": 0,
       "replies": 0,
@@ -1059,7 +1104,7 @@
     {
       "text": "what's a coding concept you wish someone explained to you in 30 seconds?",
       "sentAt": "2026-11-23T02:30:09.446Z",
-      "hoursLive": 557,
+      "hoursLive": 570,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1073,7 +1118,7 @@
     {
       "text": "every website you've ever opened started with your computer asking \"what's the number for this name?\"\n\nthat's DNS. the internet's contacts app.\n\nmade a reel series breaking down what happens when you hit enter. part 1 is up.",
       "sentAt": "2026-11-18T11:15:12.358Z",
-      "hoursLive": 668,
+      "hoursLive": 682,
       "views": 1,
       "likes": 0,
       "replies": 0,
@@ -1087,7 +1132,7 @@
     {
       "text": "if your variable is named \"temp2_final_real\" we need to talk",
       "sentAt": "2026-11-22T23:00:05.276Z",
-      "hoursLive": 560,
+      "hoursLive": 574,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1101,7 +1146,7 @@
     {
       "text": "my code works and I have no idea why.\n\nshipping it.",
       "sentAt": "2026-11-18T02:17:15.439Z",
-      "hoursLive": 677,
+      "hoursLive": 691,
       "views": 1,
       "likes": 0,
       "replies": 0,
@@ -1115,7 +1160,7 @@
     {
       "text": "AI doesn't look up your code. it predicts it, one token at a time.\n\nthat's why it's great at common patterns and can still be confidently wrong.",
       "sentAt": "2026-11-22T11:15:04.516Z",
-      "hoursLive": 572,
+      "hoursLive": 586,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1124,12 +1169,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 24
+      "score": 23
     },
     {
       "text": "build in public: the reel machine now posts twice a day on instagram and youtube. two coding series running at the same time.\n\nzero clicks from me. just a github action and a lot of json.",
       "sentAt": "2026-11-22T02:30:21.117Z",
-      "hoursLive": 581,
+      "hoursLive": 594,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1138,12 +1183,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 22
+      "score": 21
     },
     {
       "text": "the code at 2am: works perfectly\nthe code at 9am: who wrote this",
       "sentAt": "2026-11-21T23:00:06.252Z",
-      "hoursLive": 584,
+      "hoursLive": 598,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1152,12 +1197,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 20
+      "score": 19
     },
     {
       "text": "why does 50 tabs make your laptop lag?\n\nRAM fills up, so your computer starts parking stuff on the SSD (swap). the SSD is way slower than RAM.\n\nclose tabs = free RAM. restart = clear RAM.",
       "sentAt": "2026-11-21T11:15:14.411Z",
-      "hoursLive": 596,
+      "hoursLive": 610,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1166,12 +1211,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 18
+      "score": 17
     },
     {
       "text": "hot take: reading error messages is the most underrated coding skill",
       "sentAt": "2026-11-21T02:30:06.041Z",
-      "hoursLive": 605,
+      "hoursLive": 618,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1180,12 +1225,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 16
+      "score": 15
     },
     {
       "text": "what's the first thing you ever built with code? mine was not good.",
       "sentAt": "2026-11-20T23:00:07.166Z",
-      "hoursLive": 608,
+      "hoursLive": 622,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1194,12 +1239,12 @@
       "engagement": 0,
       "engagementRate": 0,
       "early": false,
-      "score": 14
+      "score": 13
     },
     {
       "text": "your computer doesn't understand python.\n\nit only runs machine code. something has to translate: a compiler (all at once, ahead of time) or an interpreter (line by line, as it runs).\n\nthat's the whole difference.",
       "sentAt": "2026-11-20T11:15:07.128Z",
-      "hoursLive": 620,
+      "hoursLive": 634,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1213,7 +1258,7 @@
     {
       "text": "good morning to everyone except the bug I left for future me yesterday",
       "sentAt": "2026-11-20T02:30:09.936Z",
-      "hoursLive": 629,
+      "hoursLive": 642,
       "views": 0,
       "likes": 0,
       "replies": 0,
@@ -1227,7 +1272,7 @@
     {
       "text": "tabs or spaces. wrong answers only.",
       "sentAt": "2026-11-18T23:00:53.464Z",
-      "hoursLive": 656,
+      "hoursLive": 670,
       "views": 0,
       "likes": 0,
       "replies": 0,

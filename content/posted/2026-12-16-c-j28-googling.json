@@ -43,5 +43,14 @@
   "captions": {
     "instagram": "How to google a coding error properly.\nExact error message, in quotes, plus the language.\n#coding #programming #learntocode #developer #codinghumor",
     "youtubeTitle": "Google coding errors like a senior dev #coding"
+  },
+  "scheduledFor": "2026-12-16T17:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ✅"
+  ],
+  "bufferIds": {
+    "instagram": "6b22259a15fab30c3c5b6f32",
+    "youtube": "6b22259a7015302f331f0e63"
   }
 }

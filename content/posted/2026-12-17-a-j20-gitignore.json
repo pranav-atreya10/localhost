@@ -41,5 +41,13 @@
   "captions": {
     "instagram": "Gitignore not working? The file's already tracked.\ngit rm --cached <file>, then commit. The file stays on your computer.\n#git #github #programming #coding #learntocode",
     "youtubeTitle": "Why .gitignore isn't ignoring your file #git"
+  },
+  "scheduledFor": "2026-12-16T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ❌"
+  ],
+  "bufferIds": {
+    "instagram": "6b22259b1052e0dcc41d1b00"
   }
 }

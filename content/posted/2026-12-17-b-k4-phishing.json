@@ -68,5 +68,13 @@
   "captions": {
     "instagram": "The one habit that beats most scam emails.\nDon't click the link. Type the site's address yourself.\n#cybersecurity #phishing #internetsafety #scams #tech",
     "youtubeTitle": "The habit that beats most scam emails #cybersecurity"
+  },
+  "scheduledFor": "2026-12-17T01:00:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ❌"
+  ],
+  "bufferIds": {
+    "instagram": "6b22259cff6a69206470e4ad"
   }
 }

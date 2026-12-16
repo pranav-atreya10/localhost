@@ -43,5 +43,13 @@
   "captions": {
     "instagram": "Changed your CSS and nothing happened?\nIt's the cache. Hard refresh: Ctrl+Shift+R (Cmd+Shift+R on Mac).\n#css #webdev #frontend #coding #devlife",
     "youtubeTitle": "CSS not updating? Do this #webdev"
+  },
+  "scheduledFor": "2026-12-17T21:30:00.000Z",
+  "results": [
+    "Instagram ✅",
+    "YouTube ❌"
+  ],
+  "bufferIds": {
+    "instagram": "6b2311579d055cc19da6457c"
   }
 }

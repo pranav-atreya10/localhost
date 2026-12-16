@@ -159,3 +159,6 @@ Newest at the bottom.
 - 2026-12-16 05:46 UTC — ❌ run failed (see the GitHub email / Actions tab for details)
 - 2026-12-16 20:54 UTC — reel **j29-traceback** for 2026-12-17 17:30 UTC — Instagram ✅, YouTube ✅
 - 2026-12-16 20:54 UTC — X post for 2026-12-17 11:15 UTC "the code: works at 3pm the code at midni…" ✅
+- 2026-12-16 22:31 UTC — reel **j22-cache** for 2026-12-17 21:30 UTC — Instagram ✅, YouTube ❌
+- 2026-12-16 22:31 UTC — ❌ YouTube: You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.
+- 2026-12-16 22:31 UTC — ❌ run failed (see the GitHub email / Actions tab for details)
